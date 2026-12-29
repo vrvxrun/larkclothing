@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lark-clothing.pages.dev/sitemap.xml

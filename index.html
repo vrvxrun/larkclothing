@@ -1,0 +1,2190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="LARK CLOTHING .CO — Where Style Meets Identity. International contemporary luxury fashion flagship." />
+<title>LARK CLOTHING .CO — International Flagship</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --white: #FFFFFF;
+    --black: #0D0D0D;
+    --charcoal: #1A1A1A;
+    --ivory: #F6F4EF;
+    --stone: #E7E3DC;
+    --beige: #D5C5B2;
+    --grey: #76736E;
+    --rule: #E4E0D8;
+    --rule-dark: #2A2A2A;
+    --danger: #8A2C2C;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --max-w: 1460px;
+    --ease: cubic-bezier(0.19, 1, 0.22, 1);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    color: var(--black);
+    background: var(--white);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: var(--sans); cursor: pointer; background: none; border: none; color: inherit; padding: 0; }
+  img { display: block; max-width: 100%; height: auto; }
+  input, select, textarea { font-family: var(--sans); font-size: 0.9375rem; color: var(--black); border-radius: 0; }
+
+  .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+  @media (min-width: 1024px) { .container { padding: 0 56px; } }
+  .serif { font-family: var(--serif); }
+  .eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--grey);
+    display: inline-block;
+  }
+  .eyebrow.light { color: rgba(255,255,255,0.82); }
+
+  /* Sharp Architectural Luxury Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 30px;
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 500;
+    border: 1px solid var(--black);
+    border-radius: 0;
+    transition: background 0.35s var(--ease), color 0.35s var(--ease), border-color 0.35s var(--ease);
+    white-space: nowrap;
+  }
+  .btn-dark { background: var(--black); color: var(--white); }
+  .btn-dark:hover { background: #262626; }
+  .btn-outline { background: transparent; color: var(--black); }
+  .btn-outline:hover { background: var(--black); color: var(--white); }
+  .btn-light { background: var(--white); color: var(--black); border-color: var(--white); }
+  .btn-light:hover { background: var(--ivory); }
+  .btn-ghost-light {
+    background: rgba(13,13,13,0.18);
+    color: var(--white);
+    border-color: rgba(255,255,255,0.78);
+    backdrop-filter: blur(4px);
+  }
+  .btn-ghost-light:hover { background: var(--white); color: var(--black); }
+  .btn-sm { padding: 9px 18px; font-size: 0.64rem; }
+  .btn-full { width: 100%; }
+  .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+  .link-line {
+    display: inline-block;
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding-bottom: 4px;
+    border-bottom: 1px solid currentColor;
+    transition: opacity 0.25s;
+  }
+  .link-line:hover { opacity: 0.6; }
+
+  /* Announcement Bar */
+  .announcement {
+    background: var(--black);
+    color: var(--ivory);
+    font-size: 0.625rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 9px 16px;
+    position: relative;
+    z-index: 80;
+  }
+
+  /* Floating Transparent -> Solid Header */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 70;
+    background: var(--white);
+    color: var(--black);
+    border-bottom: 1px solid var(--rule);
+    transition: background 0.35s var(--ease), color 0.35s var(--ease), border-color 0.35s var(--ease);
+  }
+  .site-header.over-hero {
+    position: fixed;
+    top: 31px;
+    left: 0; right: 0;
+    background: transparent;
+    color: var(--white);
+    border-bottom: 1px solid rgba(255,255,255,0.16);
+  }
+  .site-header.over-hero.scrolled {
+    background: rgba(255,255,255,0.97);
+    color: var(--black);
+    border-bottom: 1px solid var(--rule);
+    backdrop-filter: blur(12px);
+  }
+  .site-header.over-hero:not(.scrolled) .badge-count {
+    background: var(--white);
+    color: var(--black);
+  }
+  .header-inner {
+    height: 68px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
+  }
+  @media (min-width: 1080px) {
+    .header-inner { height: 74px; grid-template-columns: 230px 1fr 230px; }
+  }
+  .brand-logo {
+    font-family: var(--serif);
+    font-size: 1.08rem;
+    letter-spacing: 0.24em;
+    font-weight: 400;
+    white-space: nowrap;
+    text-align: center;
+  }
+  @media (min-width: 1080px) { .brand-logo { text-align: left; font-size: 1.15rem; } }
+
+  .desktop-nav { display: none; justify-content: center; align-items: center; gap: 28px; height: 100%; }
+  @media (min-width: 1080px) { .desktop-nav { display: flex; } }
+  .nav-item { position: relative; height: 100%; display: flex; align-items: center; }
+  .nav-link {
+    font-size: 0.67rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 6px 0;
+    position: relative;
+  }
+  .nav-link::after {
+    content: '';
+    position: absolute; left: 0; right: 0; bottom: 0;
+    height: 1px; background: currentColor;
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 0.28s var(--ease);
+  }
+  .nav-item:hover .nav-link::after, .nav-link.active::after { transform: scaleX(1); }
+
+  /* Full-width Mega Menu */
+  .mega-menu {
+    position: fixed; left: 0; right: 0; top: 105px;
+    background: var(--white); color: var(--black);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    box-shadow: 0 32px 80px rgba(0,0,0,0.09);
+    opacity: 0; visibility: hidden; transform: translateY(-6px);
+    transition: opacity 0.26s var(--ease), transform 0.26s var(--ease), visibility 0.26s;
+    z-index: 65;
+    padding: 40px 0 48px;
+  }
+  .nav-item:hover .mega-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+  .mega-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 320px; gap: 40px; align-items: start; }
+  .mega-col h4 { font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--grey); margin: 0 0 16px; font-weight: 500; }
+  .mega-col ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 11px; }
+  .mega-col a { font-size: 0.875rem; color: var(--black); transition: opacity 0.2s; }
+  .mega-col a:hover { opacity: 0.55; }
+  .mega-feature img { width: 100%; aspect-ratio: 4/3; object-fit: cover; margin-bottom: 10px; }
+  .mega-feature p { margin: 0; font-family: var(--serif); font-size: 0.95rem; }
+
+  .header-left-mobile { display: flex; align-items: center; }
+  @media (min-width: 1080px) { .header-left-mobile { display: none; } }
+  .header-icons { display: flex; align-items: center; justify-content: flex-end; gap: 14px; }
+  .icon-btn {
+    position: relative; width: 34px; height: 34px;
+    display: inline-flex; align-items: center; justify-content: center;
+    transition: opacity 0.2s;
+  }
+  .icon-btn:hover { opacity: 0.6; }
+  .icon-btn svg { width: 18px; height: 18px; stroke-width: 1.4; }
+  .badge-count {
+    position: absolute; top: 1px; right: 0;
+    min-width: 15px; height: 15px; padding: 0 4px;
+    background: var(--black); color: var(--white);
+    font-size: 0.6rem; font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .badge-count.hidden { display: none; }
+
+  /* Mobile Drawer */
+  .drawer-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.52); z-index: 90; opacity: 0; visibility: hidden; transition: 0.28s; }
+  .drawer-backdrop.open { opacity: 1; visibility: visible; }
+  .mobile-drawer {
+    position: fixed; top: 0; left: 0; bottom: 0; width: min(370px, 90vw);
+    background: var(--white); color: var(--black); z-index: 95;
+    transform: translateX(-100%); transition: transform 0.35s var(--ease);
+    display: flex; flex-direction: column; overflow-y: auto;
+  }
+  .mobile-drawer.open { transform: translateX(0); }
+  .drawer-head { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border-bottom: 1px solid var(--rule); }
+  .drawer-body { padding: 12px 24px 40px; }
+  .drawer-link {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 15px 0; border-bottom: 1px solid var(--rule);
+    font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; width: 100%; text-align: left;
+  }
+  .drawer-sub { padding: 6px 0 14px 14px; display: none; flex-direction: column; gap: 11px; }
+  .drawer-sub.open { display: flex; }
+  .drawer-sub a { font-size: 0.875rem; color: var(--grey); }
+
+  /* Search Overlay */
+  .search-overlay {
+    position: fixed; inset: 0 0 auto 0; background: var(--white); color: var(--black);
+    z-index: 100; border-bottom: 1px solid var(--rule);
+    box-shadow: 0 28px 64px rgba(0,0,0,0.14);
+    transform: translateY(-100%); transition: transform 0.32s var(--ease);
+    padding: 32px 24px 40px;
+  }
+  .search-overlay.open { transform: translateY(0); }
+  .search-row { max-width: 820px; margin: 0 auto; display: flex; align-items: center; gap: 14px; border-bottom: 1px solid var(--black); padding-bottom: 10px; }
+  .search-row input { flex: 1; border: none; outline: none; font-family: var(--serif); font-size: 1.35rem; background: transparent; }
+  .search-chips { max-width: 820px; margin: 18px auto 0; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .s-chip { font-size: 0.65rem; letter-spacing: 0.14em; text-transform: uppercase; padding: 6px 12px; border: 1px solid var(--rule); background: var(--ivory); }
+  .s-chip:hover { border-color: var(--black); }
+
+  /* Cinematic Full-Bleed Campaign Blocks */
+  .cinema-hero {
+    position: relative;
+    min-height: 92vh;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    background: var(--black);
+    overflow: hidden;
+  }
+  .cinema-band {
+    position: relative;
+    min-height: 76vh;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    background: var(--charcoal);
+    overflow: hidden;
+  }
+  @media (max-width: 768px) {
+    .cinema-hero { min-height: 82vh; }
+    .cinema-band { min-height: 62vh; }
+  }
+  .cinema-img {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+  }
+  .cinema-scrim {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(13,13,13,0.34) 0%, rgba(13,13,13,0.12) 45%, rgba(13,13,13,0.72) 100%);
+  }
+  .cinema-scrim.noir {
+    background: linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.15) 45%, rgba(0,0,0,0.82) 100%);
+  }
+  .cinema-content {
+    position: relative; z-index: 2;
+    color: var(--white);
+    padding: 72px 0 80px;
+    width: 100%;
+  }
+  .cinema-content.right { text-align: right; display: flex; flex-direction: column; align-items: flex-end; }
+  .cinema-content.center { text-align: center; display: flex; flex-direction: column; align-items: center; }
+  .cinema-display {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(2.6rem, 6.2vw, 5.25rem);
+    line-height: 1.02;
+    margin: 12px 0 18px;
+    letter-spacing: -0.015em;
+  }
+  .cinema-sub {
+    margin: 0 0 32px;
+    max-width: 520px;
+    font-size: 0.98rem;
+    color: rgba(255,255,255,0.86);
+    font-weight: 300;
+    line-height: 1.65;
+  }
+  .cinema-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+  /* Editorial Manifesto */
+  .manifesto {
+    padding: 112px 0;
+    text-align: center;
+    background: var(--white);
+  }
+  @media (max-width: 768px) { .manifesto { padding: 72px 0; } }
+  .manifesto blockquote {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(1.75rem, 3.6vw, 3.1rem);
+    line-height: 1.24;
+    max-width: 980px;
+    margin: 22px auto 26px;
+    color: var(--black);
+  }
+
+  /* Section Spacing */
+  .section { padding: 84px 0; }
+  @media (min-width: 1024px) { .section { padding: 108px 0; } }
+  .section-ivory { background: var(--ivory); }
+  .section-noir { background: var(--black); color: var(--white); }
+  .section-head {
+    display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+    gap: 16px; margin-bottom: 42px;
+  }
+  .section-head h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.85rem, 3.2vw, 2.75rem); margin: 8px 0 0; line-height: 1.12; }
+
+  /* Asymmetrical Magazine Spreads */
+  .mag-spread {
+    display: grid; grid-template-columns: 1fr; gap: 28px; align-items: start;
+  }
+  @media (min-width: 960px) {
+    .mag-spread { grid-template-columns: 1.25fr 0.75fr; gap: 48px; }
+    .mag-spread.reverse { grid-template-columns: 0.75fr 1.25fr; }
+  }
+  .mag-feature { cursor: pointer; }
+  .mag-feature img { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center top; }
+  .mag-stack { display: flex; flex-direction: column; gap: 36px; }
+
+  /* Editorial Two-Column Feature */
+  .story-split {
+    display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center;
+  }
+  @media (min-width: 960px) { .story-split { grid-template-columns: 1.1fr 0.9fr; gap: 80px; } }
+  .story-split img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+  .story-split h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 3.4vw, 3rem); margin: 12px 0 20px; line-height: 1.12; }
+  .story-split p { color: #3A3835; font-size: 0.96rem; line-height: 1.75; margin: 0 0 24px; max-width: 490px; }
+
+  /* Sharp Luxury Product Cards (No Rounded Corners, No Noisy Boxes) */
+  .prod-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 16px; }
+  @media (min-width: 768px) { .prod-grid { grid-template-columns: repeat(3, 1fr); gap: 44px 28px; } }
+  @media (min-width: 1180px) { .prod-grid.cols-4 { grid-template-columns: repeat(4, 1fr); gap: 48px 26px; } }
+
+  .p-card { display: flex; flex-direction: column; }
+  .p-media {
+    position: relative; aspect-ratio: 3/4; background: var(--ivory);
+    overflow: hidden; margin-bottom: 14px; cursor: pointer;
+  }
+  .p-media img {
+    width: 100%; height: 100%; object-fit: cover; object-position: center top;
+    transition: transform 0.85s var(--ease);
+  }
+  .p-card:hover .p-media img { transform: scale(1.03); }
+  .p-label {
+    position: absolute; top: 12px; left: 12px;
+    background: var(--white); color: var(--black);
+    font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase;
+    padding: 4px 8px; font-weight: 500;
+  }
+  .p-label.dark { background: var(--black); color: var(--white); }
+  .wish-btn {
+    position: absolute; top: 10px; right: 10px;
+    width: 32px; height: 32px;
+    background: rgba(255,255,255,0.85);
+    display: inline-flex; align-items: center; justify-content: center;
+    transition: background 0.2s;
+  }
+  .wish-btn:hover { background: var(--white); }
+  .wish-btn svg { width: 14px; height: 14px; stroke: var(--black); fill: none; stroke-width: 1.5; }
+  .wish-btn.active svg { fill: var(--black); }
+  .p-quick {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    display: grid; grid-template-columns: 1fr 1fr;
+    opacity: 0; transform: translateY(6px);
+    transition: opacity 0.28s var(--ease), transform 0.28s var(--ease);
+  }
+  .p-card:hover .p-quick { opacity: 1; transform: translateY(0); }
+  .p-quick button {
+    background: rgba(255,255,255,0.95); color: var(--black);
+    font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500;
+    padding: 11px 8px; border-top: 1px solid var(--rule);
+    transition: background 0.2s, color 0.2s;
+  }
+  .p-quick button:first-child { border-right: 1px solid var(--rule); }
+  .p-quick button:hover { background: var(--black); color: var(--white); }
+  @media (hover: none) { .p-quick { display: none; } }
+
+  .p-row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .p-name { font-size: 0.875rem; font-weight: 400; margin: 0; cursor: pointer; }
+  .p-name:hover { text-decoration: underline; }
+  .p-price { font-size: 0.875rem; font-weight: 400; white-space: nowrap; }
+  .p-sub { font-size: 0.72rem; color: var(--grey); margin: 3px 0 8px; letter-spacing: 0.04em; }
+  .swatches { display: flex; gap: 6px; align-items: center; }
+  .swatch { width: 11px; height: 11px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.22); cursor: pointer; }
+  .swatch.active { outline: 1px solid var(--black); outline-offset: 2px; }
+
+  /* Journal & Archive Grid */
+  .journal-grid { display: grid; grid-template-columns: 1fr; gap: 36px; }
+  @media (min-width: 768px) { .journal-grid { grid-template-columns: repeat(3, 1fr); gap: 32px; } }
+  .j-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; margin-bottom: 16px; }
+  .j-card h3 { font-family: var(--serif); font-weight: 400; font-size: 1.35rem; margin: 8px 0 8px; line-height: 1.25; }
+  .j-card p { font-size: 0.875rem; color: var(--grey); margin: 0 0 12px; }
+
+  /* Collection Band Strips (Distinct per Collection) */
+  .col-band {
+    display: grid; grid-template-columns: 1fr; align-items: center;
+    border-bottom: 1px solid var(--rule);
+  }
+  @media (min-width: 960px) { .col-band { grid-template-columns: 1.15fr 0.85fr; min-height: 540px; } .col-band.flip { grid-template-columns: 0.85fr 1.15fr; } .col-band.flip .col-band-img { order: 2; } }
+  .col-band-img { overflow: hidden; height: 100%; min-height: 340px; background: var(--ivory); }
+  .col-band-img img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; transition: transform 0.9s var(--ease); }
+  .col-band:hover .col-band-img img { transform: scale(1.03); }
+  .col-band-text { padding: 48px 24px; }
+  @media (min-width: 960px) { .col-band-text { padding: 64px 72px; } }
+  .col-band-text h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 3vw, 2.75rem); margin: 10px 0 14px; }
+  .col-band-text p { color: #4A4742; max-width: 420px; margin: 0 0 26px; font-size: 0.95rem; }
+
+  /* Subpage Header Banner */
+  .sub-header { padding: 56px 0 40px; border-bottom: 1px solid var(--rule); background: var(--ivory); }
+  .sub-header h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.1rem, 4vw, 3.25rem); margin: 8px 0 12px; line-height: 1.1; }
+  .sub-header p { margin: 0; max-width: 580px; color: #4A4742; font-size: 0.95rem; }
+  .breadcrumb { font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--grey); margin-bottom: 10px; }
+
+  /* Filter Toolbar & Sidebar */
+  .filter-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 18px 0; border-bottom: 1px solid var(--rule); margin-bottom: 36px; }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .f-chip { padding: 8px 15px; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; border: 1px solid var(--rule); background: var(--white); transition: 0.2s; }
+  .f-chip:hover { border-color: var(--black); }
+  .f-chip.active { background: var(--black); color: var(--white); border-color: var(--black); }
+  .select-clean { border: 1px solid var(--rule); background: var(--white); padding: 8px 12px; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; outline: none; }
+  .shop-layout { display: grid; grid-template-columns: 1fr; gap: 40px; }
+  @media (min-width: 1024px) { .shop-layout { grid-template-columns: 240px 1fr; gap: 52px; } }
+  .f-group h4 { font-size: 0.65rem; letter-spacing: 0.18em; text-transform: uppercase; margin: 0 0 12px; font-weight: 600; }
+  .f-group label { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; margin-bottom: 9px; cursor: pointer; color: #333; }
+
+  /* PDP Luxury Split */
+  .pdp-grid { display: grid; grid-template-columns: 1fr; gap: 36px; padding: 28px 0 84px; }
+  @media (min-width: 960px) { .pdp-grid { grid-template-columns: 1.2fr 0.8fr; gap: 68px; align-items: start; } }
+  .pdp-gallery { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  @media (min-width: 768px) { .pdp-gallery { grid-template-columns: 1fr 1fr; } .pdp-gallery img:first-child { grid-column: 1 / -1; } }
+  .pdp-gallery img { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center top; background: var(--ivory); }
+  .pdp-sticky { position: sticky; top: 96px; }
+  .pdp-sticky h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 3vw, 2.75rem); margin: 8px 0 10px; line-height: 1.12; }
+  .pdp-price { font-size: 1.25rem; margin-bottom: 20px; }
+  .size-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .size-btn { min-width: 50px; height: 42px; padding: 0 12px; border: 1px solid var(--rule); font-size: 0.75rem; font-weight: 500; transition: 0.2s; }
+  .size-btn:hover { border-color: var(--black); }
+  .size-btn.active { background: var(--black); color: var(--white); border-color: var(--black); }
+  .qty-box { display: inline-flex; align-items: center; border: 1px solid var(--rule); height: 44px; }
+  .qty-box button { width: 38px; height: 100%; font-size: 1.05rem; }
+  .qty-box span { min-width: 34px; text-align: center; font-size: 0.875rem; }
+  .accordion { border-top: 1px solid var(--rule); margin-top: 26px; }
+  .acc-item { border-bottom: 1px solid var(--rule); }
+  .acc-trigger { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 16px 0; font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500; text-align: left; }
+  .acc-panel { display: none; padding-bottom: 18px; font-size: 0.875rem; color: #4A4742; line-height: 1.7; }
+  .acc-item.open .acc-panel { display: block; }
+
+  /* Cart, Checkout, Forms */
+  .two-col { display: grid; grid-template-columns: 1fr; gap: 44px; padding: 48px 0 92px; }
+  @media (min-width: 960px) { .two-col { grid-template-columns: 1.35fr 0.65fr; gap: 60px; } }
+  .cart-row { display: grid; grid-template-columns: 104px 1fr; gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--rule); }
+  .cart-row img { width: 104px; aspect-ratio: 3/4; object-fit: cover; object-position: center top; background: var(--ivory); }
+  .summary-box { background: var(--ivory); padding: 32px; height: fit-content; }
+  .s-row { display: flex; justify-content: space-between; font-size: 0.875rem; margin-bottom: 12px; }
+  .s-row.total { border-top: 1px solid var(--black); padding-top: 14px; margin-top: 14px; font-size: 1rem; font-weight: 500; }
+
+  .form-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+  @media (min-width: 640px) { .form-grid.cols-2 { grid-template-columns: 1fr 1fr; } }
+  .field label { display: block; font-size: 0.64rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey); margin-bottom: 7px; font-weight: 500; }
+  .field input, .field select, .field textarea { width: 100%; border: 1px solid var(--rule); padding: 12px 14px; background: var(--white); outline: none; transition: border-color 0.2s; }
+  .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--black); }
+  .notice { background: var(--ivory); border-left: 2px solid var(--beige); padding: 15px 18px; font-size: 0.825rem; color: #3D3A36; margin: 18px 0; }
+  .pay-opt { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--rule); margin-bottom: 10px; cursor: pointer; }
+  .pay-opt.active { border-color: var(--black); background: var(--ivory); }
+
+  /* Split Auth Page */
+  .auth-split { display: grid; grid-template-columns: 1fr; min-height: 82vh; }
+  @media (min-width: 960px) { .auth-split { grid-template-columns: 1fr 1fr; height: min(86vh, 880px); min-height: 620px; } }
+  .auth-photo { display: block; position: relative; height: 280px; background: var(--charcoal); overflow: hidden; }
+  @media (min-width: 960px) { .auth-photo { height: 100%; min-height: 100%; } }
+  .auth-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 18%; display: block; }
+  .auth-panel { display: flex; align-items: center; justify-content: center; padding: 64px 28px; }
+  .auth-inner { width: 100%; max-width: 420px; }
+  .pw-wrap { position: relative; }
+  .pw-toggle { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--grey); }
+
+  /* Tables & Account */
+  .clean-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+  .clean-table th, .clean-table td { text-align: left; padding: 13px 16px; border-bottom: 1px solid var(--rule); }
+  .clean-table th { font-size: 0.65rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey); background: var(--ivory); font-weight: 500; }
+  .account-layout { display: grid; grid-template-columns: 1fr; gap: 36px; padding: 48px 0 92px; }
+  @media (min-width: 900px) { .account-layout { grid-template-columns: 240px 1fr; gap: 60px; } }
+  .account-nav button { display: block; width: 100%; text-align: left; padding: 13px 0; border-bottom: 1px solid var(--rule); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--grey); }
+  .account-nav button.active, .account-nav button:hover { color: var(--black); font-weight: 500; }
+
+  /* Timeline */
+  .timeline { display: flex; flex-direction: column; gap: 18px; margin-top: 24px; }
+  .tl-step { display: flex; gap: 14px; align-items: flex-start; }
+  .tl-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--rule); margin-top: 5px; flex-shrink: 0; }
+  .tl-dot.done { background: var(--black); }
+
+  /* Modal & Toast */
+  .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.62); z-index: 120; display: none; align-items: center; justify-content: center; padding: 20px; }
+  .modal-backdrop.open { display: flex; }
+  .modal-card { background: var(--white); width: 100%; max-width: 860px; max-height: 90vh; overflow-y: auto; position: relative; padding: 36px; }
+  .modal-close { position: absolute; top: 14px; right: 16px; width: 34px; height: 34px; font-size: 1.4rem; }
+  .toast-stack { position: fixed; bottom: 24px; right: 24px; z-index: 140; display: flex; flex-direction: column; gap: 8px; }
+  .toast { background: var(--black); color: var(--white); padding: 13px 20px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; box-shadow: 0 12px 32px rgba(0,0,0,0.28); }
+
+  /* Footer */
+  .site-footer { background: var(--black); color: var(--white); padding: 80px 0 36px; }
+  .footer-grid { display: grid; grid-template-columns: 1fr; gap: 44px; }
+  @media (min-width: 768px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr 1.2fr; gap: 36px; } }
+  .site-footer h4 { font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--beige); margin: 0 0 18px; font-weight: 500; }
+  .site-footer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 11px; }
+  .site-footer a { font-size: 0.85rem; color: rgba(255,255,255,0.74); transition: color 0.2s; }
+  .site-footer a:hover { color: var(--white); }
+  .footer-bottom { border-top: 1px solid var(--rule-dark); margin-top: 60px; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; font-size: 0.72rem; color: var(--grey); letter-spacing: 0.06em; }
+  .nl-line { display: flex; border-bottom: 1px solid rgba(255,255,255,0.45); padding-bottom: 8px; }
+  .nl-line input { flex: 1; background: transparent; border: none; outline: none; color: var(--white); font-size: 0.875rem; }
+  .nl-line input::placeholder { color: rgba(255,255,255,0.45); }
+  .nl-line button { font-size: 0.64rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--white); }
+
+  .prose { max-width: 760px; padding: 56px 0 96px; }
+  .prose h2 { font-family: var(--serif); font-weight: 400; font-size: 1.75rem; margin: 38px 0 12px; }
+  .prose p, .prose li { color: #3D3A36; font-size: 0.96rem; line-height: 1.78; }
+</style>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+<link rel="shortcut icon" href="./favicon.ico" />
+<link rel="manifest" href="./site.webmanifest" />
+<meta name="theme-color" content="#0D0D0D" />
+<meta property="og:site_name" content="LARK CLOTHING .CO" />
+<meta property="og:title" content="LARK CLOTHING .CO — Where Style Meets Identity" />
+<meta property="og:description" content="International contemporary luxury fashion flagship. Menswear, Womenswear, Collections, and The Atelier Archive." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://images.pexels.com/photos/36983437/pexels-photo-36983437.jpeg?auto=compress&cs=tinysrgb&w=1600" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="LARK CLOTHING .CO — Where Style Meets Identity" />
+<meta name="twitter:description" content="Contemporary understated luxury apparel for men and women." />
+<meta name="twitter:image" content="https://images.pexels.com/photos/36983437/pexels-photo-36983437.jpeg?auto=compress&cs=tinysrgb&w=1600" />
+</head>
+<body>
+
+<div class="announcement">Complimentary shipping on orders above ₹4,999 &nbsp;·&nbsp; Dispatch within 24–48 business hours</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <div class="header-left-mobile">
+      <button class="icon-btn" id="openMenuBtn" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="3" y1="8" x2="21" y2="8"/><line x1="3" y1="16" x2="21" y2="16"/></svg>
+      </button>
+    </div>
+
+    <a href="#/" class="brand-logo" aria-label="LARK CLOTHING .CO Home">LARK CLOTHING .CO</a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <div class="nav-item"><a href="#/new-arrivals" class="nav-link" data-route="new-arrivals">New</a></div>
+      <div class="nav-item">
+        <a href="#/men" class="nav-link" data-route="men">Men</a>
+        <div class="mega-menu">
+          <div class="container mega-grid">
+            <div class="mega-col">
+              <h4>Menswear</h4>
+              <ul>
+                <li><a href="#/men">Men's Campaign</a></li>
+                <li><a href="#/men?cat=Shirts">Shirts</a></li>
+                <li><a href="#/men?cat=T-Shirts">T-Shirts</a></li>
+                <li><a href="#/men?cat=Trousers">Trousers</a></li>
+                <li><a href="#/men?cat=Denim">Denim</a></li>
+                <li><a href="#/men?cat=Jackets">Jackets &amp; Coats</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <h4>Edits</h4>
+              <ul>
+                <li><a href="#/collection/the-essentials">The Essentials</a></li>
+                <li><a href="#/collection/modern-classics">Modern Classics</a></li>
+                <li><a href="#/collection/urban-minimalism">Urban Minimalism</a></li>
+                <li><a href="#/best-sellers">Best Sellers</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <h4>Discover</h4>
+              <ul>
+                <li><a href="#/archive">The Atelier Archive</a></li>
+                <li><a href="#/size-guide">Size Guide</a></li>
+                <li><a href="#/shop">All Products</a></li>
+              </ul>
+            </div>
+            <a href="#/men" class="mega-feature">
+              <img src="https://images.pexels.com/photos/19771533/pexels-photo-19771533.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Men's Campaign" />
+              <p>Autumn Menswear — Architectural Form</p>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="#/women" class="nav-link" data-route="women">Women</a>
+        <div class="mega-menu">
+          <div class="container mega-grid">
+            <div class="mega-col">
+              <h4>Womenswear</h4>
+              <ul>
+                <li><a href="#/women">Women's Campaign</a></li>
+                <li><a href="#/women?cat=Tops">Tops &amp; Shirts</a></li>
+                <li><a href="#/women?cat=Dresses">Dresses</a></li>
+                <li><a href="#/women?cat=Outerwear">Outerwear</a></li>
+                <li><a href="#/women?cat=Knitwear">Knitwear</a></li>
+                <li><a href="#/women?cat=Accessories">Accessories</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <h4>Edits</h4>
+              <ul>
+                <li><a href="#/collection/the-everyday-edit">The Everyday Edit</a></li>
+                <li><a href="#/collection/signature-collection">Signature Collection</a></li>
+                <li><a href="#/collection/limited-edition">Limited Edition</a></li>
+                <li><a href="#/best-sellers">Best Sellers</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <h4>Discover</h4>
+              <ul>
+                <li><a href="#/archive">The Atelier Archive</a></li>
+                <li><a href="#/craftsmanship">Craftsmanship</a></li>
+                <li><a href="#/size-guide">Size Guide</a></li>
+              </ul>
+            </div>
+            <a href="#/women" class="mega-feature">
+              <img src="https://images.pexels.com/photos/7760024/pexels-photo-7760024.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Women's Campaign" />
+              <p>Autumn Womenswear — Light &amp; Grace</p>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="#/collections" class="nav-link" data-route="collections">Collections</a>
+        <div class="mega-menu">
+          <div class="container mega-grid">
+            <div class="mega-col">
+              <h4>Permanent</h4>
+              <ul>
+                <li><a href="#/collection/the-essentials">The Essentials</a></li>
+                <li><a href="#/collection/modern-classics">Modern Classics</a></li>
+                <li><a href="#/collection/the-everyday-edit">The Everyday Edit</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <h4>Editorial</h4>
+              <ul>
+                <li><a href="#/collection/urban-minimalism">Urban Minimalism</a></li>
+                <li><a href="#/collection/signature-collection">Signature Collection</a></li>
+                <li><a href="#/collection/seasonal-collection">Seasonal Collection</a></li>
+                <li><a href="#/collection/limited-edition">Limited Edition</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <h4>The House</h4>
+              <ul>
+                <li><a href="#/our-story">Our Story</a></li>
+                <li><a href="#/craftsmanship">Craftsmanship</a></li>
+                <li><a href="#/archive">The Atelier Archive</a></li>
+              </ul>
+            </div>
+            <a href="#/archive" class="mega-feature">
+              <img src="https://images.pexels.com/photos/20868085/pexels-photo-20868085.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Signature Noir Campaign" />
+              <p>Signature Noir — Chiaroscuro Study</p>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item"><a href="#/archive" class="nav-link" data-route="archive">Archive</a></div>
+      <div class="nav-item"><a href="#/our-story" class="nav-link" data-route="our-story">Maison</a></div>
+    </nav>
+
+    <div class="header-icons">
+      <button class="icon-btn" id="openSearchBtn" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+      </button>
+      <a href="#/account" class="icon-btn" aria-label="Account">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      </a>
+      <a href="#/wishlist" class="icon-btn" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>
+        <span class="badge-count hidden" id="wishBadge">0</span>
+      </a>
+      <a href="#/cart" class="icon-btn" aria-label="Shopping Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="badge-count hidden" id="cartBadge">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Drawer -->
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="mobile-drawer" id="mobileDrawer">
+  <div class="drawer-head">
+    <span class="serif" style="letter-spacing:0.2em;font-size:0.95rem;">LARK CLOTHING .CO</span>
+    <button class="icon-btn" id="closeMenuBtn" aria-label="Close" style="font-size:1.5rem;">&times;</button>
+  </div>
+  <div class="drawer-body">
+    <a href="#/" class="drawer-link dc">Home</a>
+    <a href="#/new-arrivals" class="drawer-link dc">New Arrivals</a>
+    <div>
+      <button class="drawer-link" data-acc="dm-men">Men <span>+</span></button>
+      <div class="drawer-sub" id="dm-men">
+        <a href="#/men" class="dc">Men's Campaign</a>
+        <a href="#/men?cat=Shirts" class="dc">Shirts</a>
+        <a href="#/men?cat=T-Shirts" class="dc">T-Shirts</a>
+        <a href="#/men?cat=Trousers" class="dc">Trousers</a>
+        <a href="#/men?cat=Denim" class="dc">Denim</a>
+        <a href="#/men?cat=Jackets" class="dc">Jackets &amp; Coats</a>
+      </div>
+    </div>
+    <div>
+      <button class="drawer-link" data-acc="dm-women">Women <span>+</span></button>
+      <div class="drawer-sub" id="dm-women">
+        <a href="#/women" class="dc">Women's Campaign</a>
+        <a href="#/women?cat=Tops" class="dc">Tops &amp; Shirts</a>
+        <a href="#/women?cat=Dresses" class="dc">Dresses</a>
+        <a href="#/women?cat=Outerwear" class="dc">Outerwear</a>
+        <a href="#/women?cat=Knitwear" class="dc">Knitwear</a>
+        <a href="#/women?cat=Accessories" class="dc">Accessories</a>
+      </div>
+    </div>
+    <a href="#/collections" class="drawer-link dc">Collections</a>
+    <a href="#/best-sellers" class="drawer-link dc">Best Sellers</a>
+    <a href="#/shop" class="drawer-link dc">All Products</a>
+    <a href="#/archive" class="drawer-link dc">The Atelier Archive</a>
+    <a href="#/our-story" class="drawer-link dc">Our Story</a>
+    <a href="#/craftsmanship" class="drawer-link dc">Craftsmanship</a>
+    <a href="#/client-care" class="drawer-link dc">Client Care</a>
+    <a href="#/account" class="drawer-link dc">My Account</a>
+    <a href="#/wishlist" class="drawer-link dc">Wishlist</a>
+    <a href="#/cart" class="drawer-link dc">Shopping Bag</a>
+  </div>
+</aside>
+
+<!-- Search Overlay -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-row">
+    <input type="search" id="globalSearchInput" placeholder="Search trench, denim, merino, linen..." />
+    <button class="btn btn-dark btn-sm" id="runSearchBtn">Search</button>
+    <button class="icon-btn" id="closeSearchBtn" aria-label="Close" style="font-size:1.5rem;">&times;</button>
+  </div>
+  <div class="search-chips">
+    <span class="eyebrow">Explore:</span>
+    <button class="s-chip" data-q="Trench">Trench Coat</button>
+    <button class="s-chip" data-q="Denim">Selvedge Denim</button>
+    <button class="s-chip" data-q="Linen">Linen</button>
+    <button class="s-chip" data-q="Overcoat">Overcoat</button>
+    <button class="s-chip" data-q="Tote">Leather Tote</button>
+  </div>
+</div>
+
+<main id="app" style="min-height:70vh;"></main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="serif" style="font-size:1.15rem;letter-spacing:0.22em;margin-bottom:14px;">LARK CLOTHING .CO</div>
+        <p style="font-size:0.85rem;color:rgba(255,255,255,0.62);max-width:260px;margin:0 0 20px;line-height:1.7;">
+          Where Style Meets Identity. International contemporary silhouettes defined by proportion, restraint, and permanence.
+        </p>
+        <div style="display:flex;gap:16px;font-size:0.64rem;letter-spacing:0.16em;text-transform:uppercase;">
+          <a href="#/contact">Instagram</a>
+          <a href="#/contact">Pinterest</a>
+          <a href="#/contact">X</a>
+        </div>
+      </div>
+      <div>
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#/new-arrivals">New Arrivals</a></li>
+          <li><a href="#/men">Men</a></li>
+          <li><a href="#/women">Women</a></li>
+          <li><a href="#/collections">All Collections</a></li>
+          <li><a href="#/best-sellers">Best Sellers</a></li>
+          <li><a href="#/shop">All Products</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The Maison</h4>
+        <ul>
+          <li><a href="#/our-story">Our Story</a></li>
+          <li><a href="#/craftsmanship">Craftsmanship</a></li>
+          <li><a href="#/archive">The Atelier Archive</a></li>
+          <li><a href="#/about">About LARK</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Client Care</h4>
+        <ul>
+          <li><a href="#/client-care">Client Care Hub</a></li>
+          <li><a href="#/size-guide">Size Guide</a></li>
+          <li><a href="#/order-tracking">Order Tracking</a></li>
+          <li><a href="#/faq">FAQ</a></li>
+          <li><a href="#/contact">Contact Concierge</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Private Membership</h4>
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.62);margin:0 0 14px;">Early access to runway campaigns, limited releases, and journal editions.</p>
+        <form id="footerNlForm" class="nl-line">
+          <input type="email" id="footerNlEmail" placeholder="Email address" required />
+          <button type="submit">Join</button>
+        </form>
+        <p id="footerNlMsg" style="font-size:0.74rem;color:var(--beige);margin:8px 0 0;min-height:16px;"></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; <span id="yearSpan"></span> LARK CLOTHING .CO — All rights reserved.</div>
+      <div style="display:flex;flex-wrap:wrap;gap:20px;">
+        <a href="#/shipping-policy">Shipping</a>
+        <a href="#/returns-policy">Returns</a>
+        <a href="#/refund-policy">Refunds</a>
+        <a href="#/privacy-policy">Privacy</a>
+        <a href="#/terms">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-close" id="modalCloseBtn" aria-label="Close">&times;</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+<script>
+(function() {
+  'use strict';
+
+  /* =================================================================
+     1. 18 UNIQUE EDITORIAL & CAMPAIGN PHOTOGRAPHS
+     ================================================================= */
+  const IMG = {
+    hero: 'https://images.pexels.com/photos/36983437/pexels-photo-36983437.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    menWide: 'https://images.pexels.com/photos/19771533/pexels-photo-19771533.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    womenWide: 'https://images.pexels.com/photos/7760024/pexels-photo-7760024.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    noir: 'https://images.pexels.com/photos/20868085/pexels-photo-20868085.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    coastal: 'https://images.pexels.com/photos/9699278/pexels-photo-9699278.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    boutique: 'https://images.pexels.com/photos/16470015/pexels-photo-16470015.jpeg?auto=compress&cs=tinysrgb&w=1400',
+    craft: 'https://images.pexels.com/photos/4614239/pexels-photo-4614239.jpeg?auto=compress&cs=tinysrgb&w=1400',
+    menPortrait: 'https://images.pexels.com/photos/15330918/pexels-photo-15330918.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    womenPortrait: 'https://images.pexels.com/photos/20438302/pexels-photo-20438302.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    tee: 'https://images.pexels.com/photos/39457678/pexels-photo-39457678.jpeg?auto=compress&cs=tinysrgb&w=1000',
+    linen: 'https://images.pexels.com/photos/3021596/pexels-photo-3021596.jpeg?auto=compress&cs=tinysrgb&w=1000',
+    trench: 'https://images.pexels.com/photos/8360786/pexels-photo-8360786.jpeg?auto=compress&cs=tinysrgb&w=1000',
+    trousers: 'https://images.pexels.com/photos/5322265/pexels-photo-5322265.jpeg?auto=compress&cs=tinysrgb&w=1000',
+    dress: 'https://images.pexels.com/photos/10120979/pexels-photo-10120979.jpeg?auto=compress&cs=tinysrgb&w=1000',
+    knit: 'https://images.pexels.com/photos/5789009/pexels-photo-5789009.jpeg?auto=compress&cs=tinysrgb&w=1000',
+    jacket: 'https://images.pexels.com/photos/36344663/pexels-photo-36344663.jpeg?auto=compress&cs=tinysrgb&w=1000',
+    tote: 'https://images.pexels.com/photos/23223839/pexels-photo-23223839.jpeg?auto=compress&cs=tinysrgb&w=1000',
+    denim: 'https://images.pexels.com/photos/17792771/pexels-photo-17792771.jpeg?auto=compress&cs=tinysrgb&w=1000'
+  };
+
+  /* =================================================================
+     2. COMPLETE PRODUCT CATALOGUE (Unique Photo Per Product)
+     ================================================================= */
+  const PRODUCTS = [
+    {
+      id: 'p1', name: 'Classic Heavyweight Tee', subtitle: 'Combed cotton jersey · Relaxed block',
+      price: 2499, gender: 'Men', category: 'T-Shirts',
+      collections: ['the-essentials', 'the-everyday-edit'], tag: 'Essential',
+      bestSeller: true, isNew: true, inStock: true, stockQty: 18,
+      colors: [{ name: 'Soft Ivory', hex: '#F3EFE6' }, { name: 'Obsidian', hex: '#141414' }, { name: 'Warm Stone', hex: '#C7BCB0' }],
+      sizes: ['XS', 'S', 'M', 'L', 'XL'],
+      image: IMG.tee, gallery: [IMG.tee, IMG.craft],
+      description: 'Cut with an architectural shoulder and bound crew collar, the Classic Heavyweight Tee holds its clean line from morning through evening.',
+      fit: 'Relaxed straight fit. Take your usual size for an effortless drape.',
+      material: '100% Cotton jersey (confirm final mill GSM prior to launch).',
+      care: 'Machine wash cold inside out. Dry flat in shade. Cool iron on reverse.'
+    },
+    {
+      id: 'p2', name: 'Relaxed Linen Shirt', subtitle: 'Breathable woven linen · Soft collar',
+      price: 3899, gender: 'Women', category: 'Shirts',
+      collections: ['the-everyday-edit', 'seasonal-collection'], tag: 'New',
+      bestSeller: true, isNew: true, inStock: true, stockQty: 12,
+      colors: [{ name: 'Warm Sand', hex: '#C8B59B' }, { name: 'Alabaster', hex: '#F6F3EC' }],
+      sizes: ['XS', 'S', 'M', 'L', 'XL'],
+      image: IMG.linen, gallery: [IMG.linen, IMG.coastal],
+      description: 'Tailored with unhurried volume and tonal matte buttons, designed for coastal warmth and effortless architectural layering.',
+      fit: 'Slightly oversized tailored silhouette with gently curved hem.',
+      material: 'Woven linen (exact fiber blend & origin to be supplied).',
+      care: 'Gentle cold wash. Line dry away from direct sunlight. Steam lightly.'
+    },
+    {
+      id: 'p3', name: 'Modern Trench Coat', subtitle: 'Structured gabardine twill · Belted',
+      price: 9999, gender: 'Women', category: 'Outerwear',
+      collections: ['modern-classics', 'signature-collection'], tag: 'Signature',
+      bestSeller: true, isNew: true, inStock: true, stockQty: 7,
+      colors: [{ name: 'Obsidian Black', hex: '#141414' }, { name: 'Warm Beige', hex: '#D3C2AA' }],
+      sizes: ['XS', 'S', 'M', 'L'],
+      image: IMG.trench, gallery: [IMG.trench, IMG.womenWide],
+      description: 'An elongated double-breasted study in form. Featuring deep welt pockets, tonal belt hardware, and fluid mid-calf drape.',
+      fit: 'Structured shoulders with belted waist. True to size.',
+      material: 'Dense cotton-blend twill (water-resistance test spec pending).',
+      care: 'Specialist dry clean recommended.'
+    },
+    {
+      id: 'p4', name: 'Double-Pleat Tailored Trousers', subtitle: 'Mid-rise wool-blend · Full straight leg',
+      price: 5499, gender: 'Men', category: 'Trousers',
+      collections: ['modern-classics', 'urban-minimalism'], tag: 'Best Seller',
+      bestSeller: true, isNew: false, inStock: true, stockQty: 14,
+      colors: [{ name: 'Charcoal', hex: '#3A3B3D' }, { name: 'Deep Black', hex: '#141414' }],
+      sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+      image: IMG.trousers, gallery: [IMG.trousers, IMG.menWide],
+      description: 'Crisp front pleats fall into a balanced straight leg, uniting formal suiting discipline with everyday ease.',
+      fit: 'Mid-rise waist, tailored straight leg with clean break.',
+      material: 'Fine wool-blend suiting cloth (exact composition placeholder).',
+      care: 'Dry clean only. Hang from trouser clamp to preserve front crease.'
+    },
+    {
+      id: 'p5', name: 'Sculpted Crepe Midi Dress', subtitle: 'Sleeveless column · Draped waist',
+      price: 7999, gender: 'Women', category: 'Dresses',
+      collections: ['signature-collection', 'limited-edition'], tag: 'Limited',
+      bestSeller: false, isNew: true, inStock: true, stockQty: 5,
+      colors: [{ name: 'Soft Ivory', hex: '#F4F1EA' }, { name: 'Noir', hex: '#121212' }],
+      sizes: ['XS', 'S', 'M', 'L'],
+      image: IMG.dress, gallery: [IMG.dress, IMG.womenWide],
+      description: 'Quiet architectural tension gathers softly at the waist before cascading into an asymmetric midi hem.',
+      fit: 'Skimming column cut. Invisible centre-back zip closure.',
+      material: 'Midweight matte crepe (confirm final composition).',
+      care: 'Dry clean only. Steam from inside out on low heat.'
+    },
+    {
+      id: 'p6', name: 'Fine-Gauge Merino Crewneck', subtitle: 'Brushed knit · Ribbed trims',
+      price: 6299, gender: 'Women', category: 'Knitwear',
+      collections: ['the-essentials', 'seasonal-collection'], tag: 'Essential',
+      bestSeller: true, isNew: false, inStock: true, stockQty: 11,
+      colors: [{ name: 'Taupe Stone', hex: '#A59A8E' }, { name: 'Charcoal', hex: '#383838' }],
+      sizes: ['XS', 'S', 'M', 'L'],
+      image: IMG.knit, gallery: [IMG.knit, IMG.craft],
+      description: 'Lightly brushed knitwear proportioned for calm tonal layering beneath tailored coats or standalone ease.',
+      fit: 'Relaxed through torso with gently tapered ribbed cuffs.',
+      material: 'Fine wool-blend knit (verify final fiber grade before publishing).',
+      care: 'Hand wash cold with wool detergent. Dry flat away from heat.'
+    },
+    {
+      id: 'p7', name: 'Architectural Utility Overshirt', subtitle: 'Matte cotton twill · Boxy cut',
+      price: 6999, gender: 'Men', category: 'Jackets',
+      collections: ['urban-minimalism', 'seasonal-collection'], tag: 'New',
+      bestSeller: false, isNew: true, inStock: true, stockQty: 9,
+      colors: [{ name: 'Matte Black', hex: '#181818' }, { name: 'Warm Grey', hex: '#7A7976' }],
+      sizes: ['S', 'M', 'L', 'XL'],
+      image: IMG.jacket, gallery: [IMG.jacket, IMG.craft],
+      description: 'Crisp matte twill engineered as an elevated transitional layer with twin chest pockets and tonal placket.',
+      fit: 'Cropped boxy outerwear silhouette designed for layering.',
+      material: 'Brushed cotton twill (final GSM placeholder).',
+      care: 'Machine wash cold inside out. Do not tumble dry.'
+    },
+    {
+      id: 'p8', name: 'Structured Minimalist Tote', subtitle: 'Smooth matte finish · Rigid base',
+      price: 11499, gender: 'Women', category: 'Accessories',
+      collections: ['signature-collection', 'limited-edition'], tag: 'Limited',
+      bestSeller: true, isNew: false, inStock: true, stockQty: 4,
+      colors: [{ name: 'Obsidian Black', hex: '#111111' }],
+      sizes: ['One Size'],
+      image: IMG.tote, gallery: [IMG.tote, IMG.boutique],
+      description: 'Pure vertical geometry stripped of external logos. Designed to hold daily essentials with architectural stillness.',
+      fit: '36 cm W × 28 cm H × 13 cm D (sample measurement).',
+      material: 'Structured leather / alternative finish (confirm material classification).',
+      care: 'Wipe with soft dry cloth. Store inside dust bag.'
+    },
+    {
+      id: 'p9', name: 'Tailored Charcoal Overcoat', subtitle: 'Longline single-breasted · Notched lapel',
+      price: 14999, gender: 'Men', category: 'Jackets',
+      collections: ['modern-classics', 'signature-collection'], tag: 'Signature',
+      bestSeller: false, isNew: true, inStock: true, stockQty: 6,
+      colors: [{ name: 'Charcoal Marl', hex: '#3B3D3F' }],
+      sizes: ['S', 'M', 'L', 'XL'],
+      image: IMG.menPortrait, gallery: [IMG.menPortrait, IMG.menWide],
+      description: 'Sharp shoulder tailoring meets understated length. Crafted to anchor winter wardrobes with composed authority.',
+      fit: 'Tailored regular fit. Size up for heavy knitwear layering.',
+      material: 'Brushed wool-blend coating (exact fiber content placeholder).',
+      care: 'Specialist dry clean only.'
+    },
+    {
+      id: 'p10', name: 'Draped Ivory Silk-Blend Top', subtitle: 'Sculptural cowl fold · Fluid drape',
+      price: 4799, gender: 'Women', category: 'Tops',
+      collections: ['the-everyday-edit', 'signature-collection'], tag: 'New',
+      bestSeller: false, isNew: true, inStock: true, stockQty: 10,
+      colors: [{ name: 'Soft Ivory', hex: '#F6F3EC' }],
+      sizes: ['XS', 'S', 'M', 'L'],
+      image: IMG.womenPortrait, gallery: [IMG.womenPortrait, IMG.womenWide],
+      description: 'Diagonal folding frames the neckline with quiet luminous restraint. Pairs seamlessly with high-waisted wide trousers.',
+      fit: 'Fluid relaxed drape with extended cap sleeve.',
+      material: 'Silk-blend satin (exact fiber blend placeholder).',
+      care: 'Dry clean or delicate cold hand wash.'
+    },
+    {
+      id: 'p11', name: 'Raw Indigo Selvedge Denim', subtitle: 'Tailored straight leg · Deep wash',
+      price: 6499, gender: 'Men', category: 'Denim',
+      collections: ['urban-minimalism', 'the-essentials'], tag: 'New',
+      bestSeller: false, isNew: true, inStock: true, stockQty: 13,
+      colors: [{ name: 'Deep Indigo-Black', hex: '#1E222A' }],
+      sizes: ['30', '32', '34', '36'],
+      image: IMG.denim, gallery: [IMG.denim, IMG.craft],
+      description: 'Clean, un-distressed straight-cut denim dyed in deep indigo-black for a sharp evening-ready profile.',
+      fit: 'Mid-rise, straight through thigh to ankle.',
+      material: 'Heavyweight selvedge cotton denim (final oz weight placeholder).',
+      care: 'Wash sparingly inside out in cold water. Hang dry in shade.'
+    }
+  ];
+
+  const COLLECTIONS = [
+    { slug: 'the-essentials', name: 'The Essentials', subtitle: 'Permanent Pillars', desc: 'Quiet wardrobe foundations cut in enduring neutral proportions.', image: IMG.tee },
+    { slug: 'modern-classics', name: 'Modern Classics', subtitle: 'Tailoring Study', desc: 'Structured overcoats, sharp trousers, and silhouettes designed to outlast every cycle.', image: IMG.menWide },
+    { slug: 'the-everyday-edit', name: 'The Everyday Edit', subtitle: 'Warmth & Movement', desc: 'Breathable linen and fluid shirting engineered for calm daily wear.', image: IMG.coastal },
+    { slug: 'urban-minimalism', name: 'Urban Minimalism', subtitle: 'City Architecture', desc: 'Matte utility layers and raw selvedge denim shaped for contemporary movement.', image: IMG.denim },
+    { slug: 'signature-collection', name: 'Signature Collection', subtitle: 'Noir Edition', desc: 'Dramatic chiaroscuro tailoring representing the house at its most distilled.', image: IMG.noir },
+    { slug: 'seasonal-collection', name: 'Seasonal Collection', subtitle: 'Autumn / Winter', desc: 'Tactile knitwear and gallery-toned layers in stone, ivory, and charcoal.', image: IMG.knit },
+    { slug: 'limited-edition', name: 'Limited Edition', subtitle: 'Numbered Runs', desc: 'Small-batch sculptural pieces and logo-free leather objects.', image: IMG.tote }
+  ];
+
+  const ARCHIVE_CAMPAIGNS = [
+    { num: '01', title: 'Chiaroscuro — Signature Noir', season: 'Winter Edition', desc: 'Shot in stark monochrome studio shadow. Razor-sharp tailoring distilled to pure silhouette.', image: IMG.noir, link: '#/collection/signature-collection' },
+    { num: '02', title: 'Travertine Plaza', season: 'Autumn Menswear', desc: 'Movement across monumental limestone courtyards at golden hour.', image: IMG.menWide, link: '#/men' },
+    { num: '03', title: 'The Sunlit Gallery', season: 'Autumn Womenswear', desc: 'Quiet luminosity inside vaulted marble halls framed by ivory tailoring.', image: IMG.womenWide, link: '#/women' },
+    { num: '04', title: 'Still Water, Open Sand', season: 'Resort / Linen Study', desc: 'Unbleached linen moving softly against overcast coastal horizons.', image: IMG.coastal, link: '#/collection/the-everyday-edit' }
+  ];
+
+  const JOURNAL_ENTRIES = [
+    { tag: 'Material Study', title: 'Why Restraint Outlasts Ornament', desc: 'Inside our decision to eliminate external logos in favour of proportion, drape, and surface texture.', image: IMG.craft, link: '#/craftsmanship' },
+    { tag: 'Architecture', title: 'The Flagship Space as Gallery', desc: 'Travertine plinths, natural skylights, and silence designed to frame clothing like sculpture.', image: IMG.boutique, link: '#/our-story' },
+    { tag: 'Campaign Note', title: 'Notes from the Coastal Study', desc: 'Photographing unbleached linen against silver-grey tides and quiet wind.', image: IMG.coastal, link: '#/archive' }
+  ];
+
+  const FAQS = [
+    { q: 'How long does delivery take across India?', a: 'Orders are dispatched within 24–48 business hours and typically arrive in 3–7 business days depending on PIN code. Express dispatch is available at checkout where serviceable.' },
+    { q: 'What is your return and exchange window?', a: 'Unworn garments with original tags attached may be requested for exchange or return within [7 / 14 days — business placeholder] of delivery.' },
+    { q: 'Which payment methods are supported?', a: 'In production, checkout connects to an Indian payment gateway (e.g., Razorpay) supporting UPI, credit/debit cards, net banking, and Cash on Delivery where enabled.' },
+    { q: 'Are fabric weights and origin labels final?', a: 'Placeholder notes in this preview must be replaced with final verified mill specifications and factory disclosures before public launch.' }
+  ];
+
+  /* =================================================================
+     3. STATE & PERSISTENCE
+     ================================================================= */
+  const KEY = 'lark_flagship_v2';
+  const def = { cart: [], wishlist: [], recentlyViewed: [], discountCode: '', user: null, addresses: [], sizeUnit: 'cm', newsletter: [] };
+  const state = (() => { try { return Object.assign({}, def, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { return Object.assign({}, def); } })();
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} syncBadges(); }
+  function inr(n) { return '₹' + Number(n || 0).toLocaleString('en-IN'); }
+  function byId(id) { return PRODUCTS.find(p => p.id === id); }
+  function toast(msg) {
+    const s = document.getElementById('toastStack');
+    const d = document.createElement('div'); d.className = 'toast'; d.textContent = msg; s.appendChild(d);
+    setTimeout(() => { d.style.opacity = '0'; d.style.transition = 'opacity 0.3s'; setTimeout(() => d.remove(), 320); }, 2600);
+  }
+  function openModal(html) { document.getElementById('modalBody').innerHTML = html; document.getElementById('modalBackdrop').classList.add('open'); }
+  function closeModal() { document.getElementById('modalBackdrop').classList.remove('open'); }
+  function syncBadges() {
+    const c = state.cart.reduce((a,b) => a + b.qty, 0);
+    const cb = document.getElementById('cartBadge'); cb.textContent = c; cb.classList.toggle('hidden', !c);
+    const wb = document.getElementById('wishBadge'); wb.textContent = state.wishlist.length; wb.classList.toggle('hidden', !state.wishlist.length);
+  }
+  function addToCart(pid, color, size, qty) {
+    const p = byId(pid); if (!p || !p.inStock) { toast('Currently unavailable'); return; }
+    const col = color || p.colors[0].name, sz = size || p.sizes[0], q = Math.max(1, Number(qty) || 1);
+    const ex = state.cart.find(i => i.productId === pid && i.color === col && i.size === sz);
+    if (ex) ex.qty += q; else state.cart.push({ productId: pid, color: col, size: sz, qty: q });
+    save(); toast('Added to bag — ' + p.name + ' (' + sz + ')');
+  }
+  function toggleWish(pid) {
+    const i = state.wishlist.indexOf(pid);
+    if (i > -1) { state.wishlist.splice(i, 1); toast('Removed from wishlist'); }
+    else { state.wishlist.push(pid); toast('Saved to wishlist'); }
+    save();
+  }
+  function totals() {
+    const subtotal = state.cart.reduce((s,i) => s + ((byId(i.productId)?.price || 0) * i.qty), 0);
+    const discount = state.discountCode.toUpperCase() === 'LARK10' ? Math.round(subtotal * 0.10) : 0;
+    const net = Math.max(0, subtotal - discount);
+    const shipping = subtotal === 0 ? 0 : (net >= 4999 ? 0 : 249);
+    return { subtotal, discount, shipping, total: net + shipping, gst: Math.round(net * 0.12 / 1.12) };
+  }
+
+  /* =================================================================
+     4. PRODUCT CARD & MODALS
+     ================================================================= */
+  function pCard(p) {
+    const w = state.wishlist.includes(p.id);
+    return `
+      <article class="p-card">
+        <div class="p-media" data-nav="#/product/${p.id}">
+          <img src="${p.image}" alt="${p.name}" loading="lazy" />
+          ${p.tag ? `<span class="p-label ${p.tag==='Signature'||p.tag==='Limited'?'dark':''}">${p.tag}</span>` : ''}
+          <button class="wish-btn ${w?'active':''}" data-wish="${p.id}" aria-label="Wishlist">
+            <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>
+          </button>
+          <div class="p-quick">
+            <button type="button" data-qv="${p.id}">Quick View</button>
+            <button type="button" data-qa="${p.id}">Add to Bag</button>
+          </div>
+        </div>
+        <div class="p-row">
+          <h3 class="p-name" data-nav="#/product/${p.id}">${p.name}</h3>
+          <span class="p-price">${inr(p.price)}</span>
+        </div>
+        <div class="p-sub">${p.category} · ${p.gender}</div>
+        <div class="swatches">${p.colors.map((c,i)=>`<span class="swatch ${i===0?'active':''}" title="${c.name}" style="background:${c.hex};"></span>`).join('')}</div>
+      </article>
+    `;
+  }
+
+  function showQuickView(id) {
+    const p = byId(id); if (!p) return;
+    let col = p.colors[0].name, sz = p.sizes[0];
+    openModal(`
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;align-items:start;">
+        <img src="${p.image}" alt="${p.name}" style="width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center top;background:var(--ivory);" />
+        <div>
+          <span class="eyebrow">${p.gender} · ${p.category}</span>
+          <h2 class="serif" style="font-weight:400;font-size:1.85rem;margin:8px 0;">${p.name}</h2>
+          <div style="font-size:1.1rem;margin-bottom:14px;">${inr(p.price)}</div>
+          <p style="font-size:0.88rem;color:#444;margin:0 0 20px;line-height:1.65;">${p.description}</p>
+          <div class="eyebrow" style="margin-bottom:8px;">Colour: <strong style="color:var(--black);" id="qvCol">${col}</strong></div>
+          <div class="swatches" style="margin-bottom:18px;">${p.colors.map((c,i)=>`<button type="button" class="swatch ${i===0?'active':''}" data-qvc="${c.name}" style="width:20px;height:20px;background:${c.hex};"></button>`).join('')}</div>
+          <div class="eyebrow" style="margin-bottom:8px;">Size</div>
+          <div class="size-grid" style="margin-bottom:22px;">${p.sizes.map((s,i)=>`<button type="button" class="size-btn ${i===0?'active':''}" data-qvs="${s}">${s}</button>`).join('')}</div>
+          <button class="btn btn-dark btn-full" id="qvAdd">Add to Bag</button>
+          <div style="text-align:center;margin-top:14px;"><a href="#/product/${p.id}" class="link-line" id="qvFull">View Full Details</a></div>
+        </div>
+      </div>
+    `);
+    const b = document.getElementById('modalBody');
+    b.querySelectorAll('[data-qvc]').forEach(x => x.addEventListener('click', () => { col = x.dataset.qvc; b.querySelectorAll('[data-qvc]').forEach(y=>y.classList.remove('active')); x.classList.add('active'); document.getElementById('qvCol').textContent = col; }));
+    b.querySelectorAll('[data-qvs]').forEach(x => x.addEventListener('click', () => { sz = x.dataset.qvs; b.querySelectorAll('[data-qvs]').forEach(y=>y.classList.remove('active')); x.classList.add('active'); }));
+    document.getElementById('qvAdd').addEventListener('click', () => { addToCart(p.id, col, sz, 1); closeModal(); });
+    document.getElementById('qvFull').addEventListener('click', closeModal);
+  }
+
+  function sizeGuideModal() {
+    openModal(`
+      <span class="eyebrow">Measurements</span>
+      <h2 class="serif" style="font-weight:400;font-size:1.9rem;margin:6px 0 18px;">Size Guide</h2>
+      <p style="font-size:0.875rem;color:var(--grey);margin:0 0 18px;">Body measurements in centimetres. Garment ease varies by architectural cut.</p>
+      <div style="overflow-x:auto;">
+        <table class="clean-table">
+          <thead><tr><th>Size</th><th>Chest (cm)</th><th>Waist (cm)</th><th>Hip (cm)</th><th>Shoulder (cm)</th></tr></thead>
+          <tbody>
+            <tr><td>XS</td><td>84–88</td><td>66–70</td><td>90–94</td><td>40</td></tr>
+            <tr><td>S</td><td>89–94</td><td>71–76</td><td>95–100</td><td>42</td></tr>
+            <tr><td>M</td><td>95–100</td><td>77–82</td><td>101–106</td><td>44</td></tr>
+            <tr><td>L</td><td>101–106</td><td>83–88</td><td>107–112</td><td>46</td></tr>
+            <tr><td>XL</td><td>107–112</td><td>89–94</td><td>113–118</td><td>48</td></tr>
+            <tr><td>XXL</td><td>113–118</td><td>95–100</td><td>119–124</td><td>50</td></tr>
+          </tbody>
+        </table>
+      </div>
+    `);
+  }
+
+  /* =================================================================
+     5. DISTINCT, ART-DIRECTED PAGE RENDERERS (21+ PAGES)
+     ================================================================= */
+  const app = document.getElementById('app');
+
+  /* PAGE 1 — FULL 13-CHAPTER EDITORIAL FLAGSHIP HOME */
+  function renderHome() {
+    app.innerHTML = `
+      <!-- Full-Screen Campaign Hero -->
+      <section class="cinema-hero">
+        <img class="cinema-img" src="${IMG.hero}" alt="LARK Autumn/Winter Cinema Campaign" />
+        <div class="cinema-scrim"></div>
+        <div class="container cinema-content">
+          <span class="eyebrow light">Autumn / Winter Campaign</span>
+          <h1 class="cinema-display">Where Style<br/>Meets Identity.</h1>
+          <p class="cinema-sub">Architectural silhouettes shaped in silence. Monochrome wool, unbleached linen, and enduring proportion crafted for an understated life.</p>
+          <div class="cinema-actions">
+            <a href="#/new-arrivals" class="btn btn-light">Explore Collection</a>
+            <a href="#/men" class="btn btn-ghost-light">Shop Men</a>
+            <a href="#/women" class="btn btn-ghost-light">Shop Women</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial Introduction Manifesto -->
+      <section class="manifesto">
+        <div class="container">
+          <span class="eyebrow">The Maison</span>
+          <blockquote>“An exercise in quiet permanence — garments stripped of ornament so proportion, drape, and individual identity take the room.”</blockquote>
+          <a href="#/our-story" class="link-line">Discover Our Philosophy</a>
+        </div>
+      </section>
+
+      <!-- Full-Width Men's Cinema Campaign -->
+      <section class="cinema-band">
+        <img class="cinema-img" src="${IMG.menWide}" alt="LARK Men's Travertine Plaza Campaign" />
+        <div class="cinema-scrim"></div>
+        <div class="container cinema-content">
+          <span class="eyebrow light">Campaign I · Menswear</span>
+          <h2 class="cinema-display" style="font-size:clamp(2.2rem,5vw,4.3rem);">Defined by<br/>Simplicity.</h2>
+          <p class="cinema-sub">Longline wool coats, raw selvedge denim, and double-pleated suiting photographed in late afternoon light.</p>
+          <a href="#/men" class="btn btn-light">Enter Menswear</a>
+        </div>
+      </section>
+
+      <!-- Full-Width Women's Cinema Campaign -->
+      <section class="cinema-band">
+        <img class="cinema-img" src="${IMG.womenWide}" alt="LARK Women's Sunlit Gallery Campaign" />
+        <div class="cinema-scrim"></div>
+        <div class="container cinema-content right">
+          <span class="eyebrow light">Campaign II · Womenswear</span>
+          <h2 class="cinema-display" style="font-size:clamp(2.2rem,5vw,4.3rem);">Modern Form.<br/>Quiet Grace.</h2>
+          <p class="cinema-sub">Belted gabardine trenches, draped silk-blend tops, and sculpted crepe dresses moving through sunlit marble halls.</p>
+          <a href="#/women" class="btn btn-light">Enter Womenswear</a>
+        </div>
+      </section>
+
+      <!-- New Season Asymmetrical Magazine Spread -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div><span class="eyebrow">Seasonal Study</span><h2>New Season Collection</h2></div>
+            <a href="#/new-arrivals" class="link-line">View All Releases</a>
+          </div>
+          <div class="mag-spread">
+            <div class="mag-feature" data-nav="#/product/p3">
+              <img src="${IMG.trench}" alt="Modern Trench Coat" />
+              <div class="p-row" style="margin-top:16px;">
+                <span class="serif" style="font-size:1.45rem;">Modern Trench Coat</span>
+                <span style="font-size:0.95rem;">${inr(9999)}</span>
+              </div>
+              <p class="p-sub" style="margin-top:4px;">Double-breasted structured twill — Signature Edition</p>
+            </div>
+            <div class="mag-stack">
+              ${pCard(byId('p2'))}
+              ${pCard(byId('p11'))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- The LARK Essentials -->
+      <section class="section section-ivory">
+        <div class="container">
+          <div class="section-head">
+            <div><span class="eyebrow">Permanent Wardrobe</span><h2>The LARK Essentials</h2></div>
+            <a href="#/collection/the-essentials" class="link-line">Explore Essentials</a>
+          </div>
+          <div class="prod-grid cols-4">
+            ${['p1','p6','p4','p8'].map(id => pCard(byId(id))).join('')}
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Collection — Dark Noir Saint Laurent Chapter -->
+      <section class="cinema-band" style="min-height:84vh;">
+        <img class="cinema-img" src="${IMG.noir}" alt="LARK Signature Noir Campaign" />
+        <div class="cinema-scrim noir"></div>
+        <div class="container cinema-content center">
+          <span class="eyebrow light">Edition III · Limited Study</span>
+          <h2 class="cinema-display" style="font-size:clamp(2.4rem,5.6vw,4.8rem);">Signature Noir</h2>
+          <p class="cinema-sub">Evening coats and sharp tailoring stripped of colour to reveal pure line and shadow.</p>
+          <div class="cinema-actions">
+            <a href="#/collection/signature-collection" class="btn btn-light">View Signature Collection</a>
+            <a href="#/archive" class="btn btn-ghost-light">Campaign Archive</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Curated Product Showcase -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div><span class="eyebrow">Selected Garments</span><h2>Curated Showcase</h2></div>
+            <a href="#/shop" class="link-line">Shop All Pieces</a>
+          </div>
+          <div class="prod-grid cols-4">
+            ${['p5','p7','p9','p10'].map(id => pCard(byId(id))).join('')}
+          </div>
+        </div>
+      </section>
+
+      <!-- Brand Philosophy & Boutique Interior -->
+      <section class="section section-ivory">
+        <div class="container story-split">
+          <img src="${IMG.boutique}" alt="LARK Flagship Boutique Interior" loading="lazy" />
+          <div>
+            <span class="eyebrow">Brand Philosophy</span>
+            <h2>Less, But Better.</h2>
+            <p>Inside our minimalist flagship, silence and natural light frame each garment without distraction. LARK designs for individuals who favour calm permanence over hurried trends — clothing that speaks through structure long before a label is seen.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:14px;">
+              <a href="#/our-story" class="btn btn-dark">Our Story</a>
+              <a href="#/craftsmanship" class="btn btn-outline">Craftsmanship</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Campaign Archive Full-Width Coastal Film Band -->
+      <section class="cinema-band" style="min-height:70vh;">
+        <img class="cinema-img" src="${IMG.coastal}" alt="Coastal Linen Campaign Archive" />
+        <div class="cinema-scrim"></div>
+        <div class="container cinema-content">
+          <span class="eyebrow light">The Atelier Archive</span>
+          <h2 class="cinema-display" style="font-size:clamp(2rem,4.4vw,3.6rem);">Still Water,<br/>Open Sand.</h2>
+          <p class="cinema-sub">Revisit our seasonal visual essays — from monochrome studio tailoring to coastal unbleached linen.</p>
+          <a href="#/archive" class="btn btn-ghost-light">Enter The Archive</a>
+        </div>
+      </section>
+
+      <!-- Private Journal -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div><span class="eyebrow">Editorial Dispatches</span><h2>Private Journal</h2></div>
+            <a href="#/archive" class="link-line">All Stories</a>
+          </div>
+          <div class="journal-grid">
+            ${JOURNAL_ENTRIES.map(j => `
+              <article class="j-card" style="cursor:pointer;" data-nav="${j.link}">
+                <img src="${j.image}" alt="${j.title}" loading="lazy" />
+                <span class="eyebrow">${j.tag}</span>
+                <h3>${j.title}</h3>
+                <p>${j.desc}</p>
+                <span class="link-line">Read Essay</span>
+              </article>
+            `).join('')}
+          </div>
+        </div>
+      </section>
+
+      <!-- Exclusive Membership Newsletter -->
+      <section class="section section-noir">
+        <div class="container" style="text-align:center;max-width:620px;">
+          <span class="eyebrow light" style="color:var(--beige);">Private Membership</span>
+          <h2 class="serif" style="font-weight:400;font-size:clamp(2.1rem,3.8vw,3.1rem);margin:12px 0 16px;">Enter the Inner Circle</h2>
+          <p style="color:rgba(255,255,255,0.68);margin:0 0 32px;font-size:0.95rem;">Receive private previews of seasonal campaigns, early access to limited editions, and dispatches from the house.</p>
+          <form id="homeNlForm" style="display:flex;flex-wrap:wrap;gap:10px;">
+            <input type="email" id="homeNlEmail" placeholder="Enter your email address" required style="flex:1;min-width:240px;padding:13px 16px;background:var(--white);border:none;outline:none;" />
+            <button class="btn btn-light" type="submit">Join</button>
+          </form>
+          <p id="homeNlMsg" style="font-size:0.78rem;color:var(--beige);margin:12px 0 0;min-height:18px;"></p>
+        </div>
+      </section>
+    `;
+    document.getElementById('homeNlForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const em = document.getElementById('homeNlEmail').value.trim();
+      state.newsletter.push(em); save();
+      document.getElementById('homeNlMsg').textContent = 'Preview recorded: ' + em + ' (Connect email API such as Resend/Mailchimp for live membership).';
+      e.target.reset();
+    });
+  }
+
+  /* PAGE 2 — MEN'S FULL-LENGTH CAMPAIGN */
+  function renderMen(qp) {
+    const cats = ['All', 'Shirts', 'T-Shirts', 'Trousers', 'Denim', 'Jackets'];
+    let activeCat = qp.get('cat') || 'All', sort = 'newest';
+    function draw() {
+      let list = PRODUCTS.filter(p => p.gender === 'Men');
+      if (activeCat !== 'All') list = list.filter(p => p.category === activeCat);
+      if (sort === 'price-asc') list.sort((a,b) => a.price - b.price);
+      if (sort === 'price-desc') list.sort((a,b) => b.price - a.price);
+      app.innerHTML = `
+        <section class="cinema-hero" style="min-height:80vh;">
+          <img class="cinema-img" src="${IMG.menWide}" alt="LARK Menswear Campaign" />
+          <div class="cinema-scrim"></div>
+          <div class="container cinema-content">
+            <span class="eyebrow light">LARK Menswear</span>
+            <h1 class="cinema-display" style="font-size:clamp(2.4rem,5.4vw,4.5rem);">Architectural<br/>Tailoring.</h1>
+            <p class="cinema-sub">Sharp overcoats, structured twill overshirts, double-pleat wool trousers, and deep indigo selvedge denim.</p>
+          </div>
+        </section>
+
+        <section class="section" style="padding-bottom:32px;">
+          <div class="container">
+            <div class="filter-bar">
+              <div class="chip-row">${cats.map(c => `<button class="f-chip ${c===activeCat?'active':''}" data-mc="${c}">${c}</button>`).join('')}</div>
+              <select class="select-clean" id="mSort">
+                <option value="newest" ${sort==='newest'?'selected':''}>Sort: Featured</option>
+                <option value="price-asc" ${sort==='price-asc'?'selected':''}>Price: Low to High</option>
+                <option value="price-desc" ${sort==='price-desc'?'selected':''}>Price: High to Low</option>
+              </select>
+            </div>
+            ${list.length ? `<div class="prod-grid cols-4">${list.map(pCard).join('')}</div>`
+              : `<div style="padding:56px 0;text-align:center;"><p class="serif" style="font-size:1.4rem;">No menswear items in ${activeCat} yet.</p><button class="btn btn-outline btn-sm" id="mReset">View All Men</button></div>`}
+          </div>
+        </section>
+
+        <section class="section section-ivory">
+          <div class="container story-split">
+            <img src="${IMG.menPortrait}" alt="Tailored Charcoal Overcoat Look" style="aspect-ratio:3/4;max-height:660px;object-position:center top;" />
+            <div>
+              <span class="eyebrow">Seasonal Focus</span>
+              <h2>The Monochrome Coat</h2>
+              <p>Anchored in deep charcoal and obsidian black, our men's outerwear silhouette balances clean shoulders with unhurried length — engineered to move seamlessly over fine jersey or structured knitwear.</p>
+              <a href="#/product/p9" class="btn btn-dark">Shop Charcoal Overcoat</a>
+            </div>
+          </div>
+        </section>
+      `;
+      app.querySelectorAll('[data-mc]').forEach(b => b.addEventListener('click', () => { activeCat = b.dataset.mc; draw(); }));
+      document.getElementById('mSort').addEventListener('change', e => { sort = e.target.value; draw(); });
+      const mr = document.getElementById('mReset'); if (mr) mr.addEventListener('click', () => { activeCat = 'All'; draw(); });
+    }
+    draw();
+  }
+
+  /* PAGE 3 — WOMEN'S FULL-LENGTH CAMPAIGN */
+  function renderWomen(qp) {
+    const cats = ['All', 'Tops', 'Shirts', 'Dresses', 'Outerwear', 'Knitwear', 'Accessories'];
+    let activeCat = qp.get('cat') || 'All', sort = 'newest';
+    function draw() {
+      let list = PRODUCTS.filter(p => p.gender === 'Women');
+      if (activeCat !== 'All') list = list.filter(p => p.category === activeCat);
+      if (sort === 'price-asc') list.sort((a,b) => a.price - b.price);
+      if (sort === 'price-desc') list.sort((a,b) => b.price - a.price);
+      app.innerHTML = `
+        <section class="cinema-hero" style="min-height:80vh;">
+          <img class="cinema-img" src="${IMG.womenWide}" alt="LARK Womenswear Campaign" />
+          <div class="cinema-scrim"></div>
+          <div class="container cinema-content right">
+            <span class="eyebrow light">LARK Womenswear</span>
+            <h1 class="cinema-display" style="font-size:clamp(2.4rem,5.4vw,4.5rem);">Sculpted<br/>Stillness.</h1>
+            <p class="cinema-sub">Luminous ivory crepe, relaxed sand linen, structured outerwear, and unbranded leather objects.</p>
+          </div>
+        </section>
+
+        <section class="section" style="padding-bottom:32px;">
+          <div class="container">
+            <div class="filter-bar">
+              <div class="chip-row">${cats.map(c => `<button class="f-chip ${c===activeCat?'active':''}" data-wc="${c}">${c}</button>`).join('')}</div>
+              <select class="select-clean" id="wSort">
+                <option value="newest" ${sort==='newest'?'selected':''}>Sort: Featured</option>
+                <option value="price-asc" ${sort==='price-asc'?'selected':''}>Price: Low to High</option>
+                <option value="price-desc" ${sort==='price-desc'?'selected':''}>Price: High to Low</option>
+              </select>
+            </div>
+            <div class="prod-grid cols-4">${list.map(pCard).join('')}</div>
+          </div>
+        </section>
+
+        <section class="cinema-band" style="min-height:66vh;">
+          <img class="cinema-img" src="${IMG.coastal}" alt="Coastal Linen Edit" />
+          <div class="cinema-scrim"></div>
+          <div class="container cinema-content">
+            <span class="eyebrow light">Seasonal Mood</span>
+            <h2 class="cinema-display" style="font-size:clamp(2rem,4vw,3.4rem);">The Everyday Edit</h2>
+            <p class="cinema-sub">Soft woven linen and fluid draping photographed along overcast shores.</p>
+            <a href="#/product/p2" class="btn btn-light">Shop Relaxed Linen Shirt</a>
+          </div>
+        </section>
+      `;
+      app.querySelectorAll('[data-wc]').forEach(b => b.addEventListener('click', () => { activeCat = b.dataset.wc; draw(); }));
+      document.getElementById('wSort').addEventListener('change', e => { sort = e.target.value; draw(); });
+    }
+    draw();
+  }
+
+  /* PAGE 4 — NEW ARRIVALS */
+  function renderNewArrivals() {
+    const items = PRODUCTS.filter(p => p.isNew);
+    app.innerHTML = `
+      <section class="cinema-hero" style="min-height:66vh;">
+        <img class="cinema-img" src="${IMG.noir}" alt="New Arrivals Campaign" />
+        <div class="cinema-scrim noir"></div>
+        <div class="container cinema-content center">
+          <span class="eyebrow light">Seasonal Release</span>
+          <h1 class="cinema-display">New Arrivals</h1>
+          <p class="cinema-sub">The latest architectural silhouettes introduced across Menswear, Womenswear, and Limited Editions.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="prod-grid cols-4">${items.map(pCard).join('')}</div>
+        </div>
+      </section>
+    `;
+  }
+
+  /* PAGE 5 — COLLECTIONS DIRECTORY (DISTINCT BANDS) */
+  function renderCollections() {
+    app.innerHTML = `
+      <section class="sub-header">
+        <div class="container">
+          <div class="breadcrumb"><a href="#/">Home</a> / Collections</div>
+          <span class="eyebrow">Seven Editorial Universes</span>
+          <h1>Collections</h1>
+          <p>Each collection explores a distinct tension between architecture, light, and material restraint.</p>
+        </div>
+      </section>
+      <div>
+        ${COLLECTIONS.map((c, idx) => `
+          <article class="col-band ${idx % 2 === 1 ? 'flip' : ''}" style="cursor:pointer;" data-nav="#/collection/${c.slug}">
+            <div class="col-band-img"><img src="${c.image}" alt="${c.name}" loading="lazy" /></div>
+            <div class="col-band-text">
+              <span class="eyebrow">0${idx+1} · ${c.subtitle}</span>
+              <h2>${c.name}</h2>
+              <p>${c.desc}</p>
+              <span class="link-line">Explore Collection</span>
+            </div>
+          </article>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  function renderCollectionDetail(slug) {
+    const c = COLLECTIONS.find(x => x.slug === slug);
+    if (!c) { render404(); return; }
+    let list = PRODUCTS.filter(p => p.collections.includes(slug));
+    if (!list.length) list = PRODUCTS.slice(0, 4);
+    app.innerHTML = `
+      <section class="cinema-hero" style="min-height:66vh;">
+        <img class="cinema-img" src="${c.image}" alt="${c.name}" />
+        <div class="cinema-scrim"></div>
+        <div class="container cinema-content">
+          <span class="eyebrow light">${c.subtitle}</span>
+          <h1 class="cinema-display" style="font-size:clamp(2.3rem,5vw,4.2rem);">${c.name}</h1>
+          <p class="cinema-sub">${c.desc}</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="prod-grid cols-4">${list.map(pCard).join('')}</div>
+        </div>
+      </section>
+    `;
+  }
+
+  /* PAGE 6 — BEST SELLERS */
+  function renderBestSellers() {
+    const list = PRODUCTS.filter(p => p.bestSeller);
+    app.innerHTML = `
+      <section class="sub-header">
+        <div class="container">
+          <div class="breadcrumb"><a href="#/">Home</a> / Best Sellers</div>
+          <span class="eyebrow">Curated Sample Selection</span>
+          <h1>Best Sellers</h1>
+          <p>Most requested house silhouettes shown as representative sample data until live order analytics are connected.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="mag-spread" style="margin-bottom:64px;">
+            <div class="mag-feature" data-nav="#/product/${list[2].id}">
+              <img src="${list[2].image}" alt="${list[2].name}" />
+              <div class="p-row" style="margin-top:14px;"><span class="serif" style="font-size:1.4rem;">${list[2].name}</span><span>${inr(list[2].price)}</span></div>
+            </div>
+            <div class="mag-stack">${pCard(list[0])}${pCard(list[3])}</div>
+          </div>
+          <div class="prod-grid">${list.slice(1).map(pCard).join('')}</div>
+        </div>
+      </section>
+    `;
+  }
+
+  /* PAGE 7 — ALL PRODUCTS (SEARCHABLE + FILTERABLE) */
+  function renderShop(qp) {
+    let f = { q: qp.get('q') || '', gender: 'All', category: 'All', size: 'All', maxPrice: 18000, stock: false, sort: 'newest' };
+    const cats = ['All', ...new Set(PRODUCTS.map(p => p.category))];
+    const sizes = ['All', 'XS', 'S', 'M', 'L', 'XL', 'XXL', '30', '32', '34', '36', 'One Size'];
+    function draw() {
+      let list = PRODUCTS.filter(p => {
+        if (f.q && !(p.name+' '+p.category+' '+p.gender+' '+p.subtitle+' '+p.description).toLowerCase().includes(f.q.toLowerCase())) return false;
+        if (f.gender !== 'All' && p.gender !== f.gender) return false;
+        if (f.category !== 'All' && p.category !== f.category) return false;
+        if (f.size !== 'All' && !p.sizes.includes(f.size)) return false;
+        if (p.price > f.maxPrice) return false;
+        if (f.stock && !p.inStock) return false;
+        return true;
+      });
+      if (f.sort === 'price-asc') list.sort((a,b) => a.price - b.price);
+      if (f.sort === 'price-desc') list.sort((a,b) => b.price - a.price);
+      if (f.sort === 'popular') list.sort((a,b) => (b.bestSeller?1:0) - (a.bestSeller?1:0));
+
+      app.innerHTML = `
+        <section class="sub-header">
+          <div class="container">
+            <div class="breadcrumb"><a href="#/">Home</a> / All Products</div>
+            <span class="eyebrow">Complete Catalogue</span>
+            <h1>All Products</h1>
+            <p>${list.length} garment${list.length===1?'':'s'} available to explore.</p>
+          </div>
+        </section>
+        <section class="section" style="padding-top:44px;">
+          <div class="container shop-layout">
+            <aside style="display:flex;flex-direction:column;gap:24px;">
+              <div class="f-group"><h4>Search</h4><input type="search" id="sfQ" value="${f.q}" placeholder="Keyword..." style="width:100%;border:1px solid var(--rule);padding:9px 12px;outline:none;" /></div>
+              <div class="f-group"><h4>Gender</h4>${['All','Men','Women'].map(g=>`<label><input type="radio" name="fg" value="${g}" ${f.gender===g?'checked':''}/> ${g}</label>`).join('')}</div>
+              <div class="f-group"><h4>Category</h4><select id="sfCat" class="select-clean" style="width:100%;">${cats.map(c=>`<option value="${c}" ${f.category===c?'selected':''}>${c}</option>`).join('')}</select></div>
+              <div class="f-group"><h4>Size</h4><div class="chip-row">${sizes.map(s=>`<button type="button" class="f-chip ${f.size===s?'active':''}" data-sfs="${s}">${s}</button>`).join('')}</div></div>
+              <div class="f-group"><h4>Max Price: ${inr(f.maxPrice)}</h4><input type="range" id="sfP" min="2500" max="18000" step="500" value="${f.maxPrice}" style="width:100%;accent-color:var(--black);" /></div>
+              <div class="f-group"><label><input type="checkbox" id="sfSt" ${f.stock?'checked':''}/> In stock only</label></div>
+              <button class="btn btn-outline btn-sm" id="sfRes">Reset All</button>
+            </aside>
+            <div>
+              <div class="filter-bar" style="padding-top:0;">
+                <span class="eyebrow">${list.length} piece${list.length===1?'':'s'}</span>
+                <select class="select-clean" id="sfSort">
+                  <option value="newest" ${f.sort==='newest'?'selected':''}>Sort: Featured</option>
+                  <option value="popular" ${f.sort==='popular'?'selected':''}>Sort: Popularity</option>
+                  <option value="price-asc" ${f.sort==='price-asc'?'selected':''}>Price: Low to High</option>
+                  <option value="price-desc" ${f.sort==='price-desc'?'selected':''}>Price: High to Low</option>
+                </select>
+              </div>
+              ${list.length ? `<div class="prod-grid">${list.map(pCard).join('')}</div>`
+                : `<div style="padding:72px 0;text-align:center;"><p class="serif" style="font-size:1.5rem;">No pieces match your selection.</p></div>`}
+            </div>
+          </div>
+        </section>
+      `;
+      document.getElementById('sfQ').addEventListener('change', e => { f.q = e.target.value.trim(); draw(); });
+      app.querySelectorAll('input[name="fg"]').forEach(r => r.addEventListener('change', e => { f.gender = e.target.value; draw(); }));
+      document.getElementById('sfCat').addEventListener('change', e => { f.category = e.target.value; draw(); });
+      app.querySelectorAll('[data-sfs]').forEach(b => b.addEventListener('click', () => { f.size = b.dataset.sfs; draw(); }));
+      document.getElementById('sfP').addEventListener('input', e => { f.maxPrice = Number(e.target.value); draw(); });
+      document.getElementById('sfSt').addEventListener('change', e => { f.stock = e.target.checked; draw(); });
+      document.getElementById('sfSort').addEventListener('change', e => { f.sort = e.target.value; draw(); });
+      document.getElementById('sfRes').addEventListener('click', () => { f = { q:'', gender:'All', category:'All', size:'All', maxPrice:18000, stock:false, sort:'newest' }; draw(); });
+    }
+    draw();
+  }
+
+  /* PAGE 8 — PRODUCT DETAILS */
+  function renderPDP(id) {
+    const p = byId(id); if (!p) { render404(); return; }
+    state.recentlyViewed = [id, ...state.recentlyViewed.filter(x => x !== id)].slice(0, 4); save();
+    let col = p.colors[0].name, sz = p.sizes[0], qty = 1;
+    const rel = PRODUCTS.filter(x => x.id !== p.id && (x.gender === p.gender || x.category === p.category)).slice(0, 4);
+    app.innerHTML = `
+      <div class="container">
+        <div class="breadcrumb" style="padding-top:24px;"><a href="#/">Home</a> / <a href="#/${p.gender.toLowerCase()}">${p.gender}</a> / ${p.name}</div>
+        <div class="pdp-grid">
+          <div class="pdp-gallery">
+            ${p.gallery.map(g => `<img src="${g}" alt="${p.name}" />`).join('')}
+          </div>
+          <div class="pdp-sticky">
+            <span class="eyebrow">${p.gender} · ${p.category}</span>
+            <h1>${p.name}</h1>
+            <div class="pdp-price">${inr(p.price)} <span style="font-size:0.75rem;color:var(--grey);">Incl. of all taxes</span></div>
+            <p style="color:#444;font-size:0.94rem;line-height:1.7;margin:0 0 24px;">${p.description}</p>
+
+            <div class="eyebrow" style="margin-bottom:8px;">Colour: <strong style="color:var(--black);" id="pdpCol">${col}</strong></div>
+            <div class="swatches" style="margin-bottom:22px;">
+              ${p.colors.map((c,i)=>`<button type="button" class="swatch ${i===0?'active':''}" data-pc="${c.name}" style="width:22px;height:22px;background:${c.hex};"></button>`).join('')}
+            </div>
+
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <span class="eyebrow">Size</span>
+              <button type="button" class="link-line" id="sgBtn" style="font-size:0.62rem;">Size Guide</button>
+            </div>
+            <div class="size-grid">
+              ${p.sizes.map((s,i)=>`<button type="button" class="size-btn ${i===0?'active':''}" data-ps="${s}">${s}</button>`).join('')}
+            </div>
+            <div style="font-size:0.76rem;color:${p.inStock?'#3A5A40':'var(--danger)'};margin:6px 0 20px;">${p.inStock ? `In stock (${p.stockQty} units in sample inventory)` : 'Out of stock'}</div>
+
+            <div style="display:flex;gap:10px;margin-bottom:10px;">
+              <div class="qty-box"><button type="button" id="qd">−</button><span id="qv">1</span><button type="button" id="qi">+</button></div>
+              <button type="button" class="btn btn-dark" style="flex:1;" id="addBagBtn">Add to Bag</button>
+            </div>
+            <button type="button" class="btn btn-outline btn-full" id="buyBtn">Buy Now</button>
+
+            <div class="accordion">
+              <div class="acc-item open"><button class="acc-trigger" type="button">Fit &amp; Silhouette <span>−</span></button><div class="acc-panel">${p.fit}</div></div>
+              <div class="acc-item"><button class="acc-trigger" type="button">Fabric &amp; Origin <span>+</span></button><div class="acc-panel">${p.material}</div></div>
+              <div class="acc-item"><button class="acc-trigger" type="button">Care Instructions <span>+</span></button><div class="acc-panel">${p.care}</div></div>
+              <div class="acc-item"><button class="acc-trigger" type="button">Delivery &amp; Returns <span>+</span></button><div class="acc-panel">Complimentary standard shipping on orders of ₹4,999+. Dispatch within 24–48 business hours. See <a href="#/client-care" style="text-decoration:underline;">Client Care</a>.</div></div>
+            </div>
+          </div>
+        </div>
+        <section class="section" style="border-top:1px solid var(--rule);padding-top:64px;">
+          <div class="section-head"><div><span class="eyebrow">Styled With</span><h2>Related Pieces</h2></div></div>
+          <div class="prod-grid cols-4">${rel.map(pCard).join('')}</div>
+        </section>
+      </div>
+    `;
+    app.querySelectorAll('[data-pc]').forEach(b => b.addEventListener('click', () => { col = b.dataset.pc; app.querySelectorAll('[data-pc]').forEach(x=>x.classList.remove('active')); b.classList.add('active'); document.getElementById('pdpCol').textContent = col; }));
+    app.querySelectorAll('[data-ps]').forEach(b => b.addEventListener('click', () => { sz = b.dataset.ps; app.querySelectorAll('[data-ps]').forEach(x=>x.classList.remove('active')); b.classList.add('active'); }));
+    document.getElementById('qd').addEventListener('click', () => { qty = Math.max(1, qty-1); document.getElementById('qv').textContent = qty; });
+    document.getElementById('qi').addEventListener('click', () => { qty = Math.min(10, qty+1); document.getElementById('qv').textContent = qty; });
+    document.getElementById('addBagBtn').addEventListener('click', () => addToCart(p.id, col, sz, qty));
+    document.getElementById('buyBtn').addEventListener('click', () => { addToCart(p.id, col, sz, qty); navigate('#/checkout'); });
+    document.getElementById('sgBtn').addEventListener('click', sizeGuideModal);
+    app.querySelectorAll('.acc-trigger').forEach(btn => btn.addEventListener('click', () => { const op = btn.parentElement.classList.toggle('open'); btn.querySelector('span').textContent = op ? '−' : '+'; }));
+  }
+
+  /* PAGE 9 — SHOPPING BAG */
+  function renderCart() {
+    const t = totals();
+    if (!state.cart.length) {
+      app.innerHTML = `<section style="text-align:center;padding:120px 24px;"><span class="eyebrow">Shopping Bag</span><h1 class="serif" style="font-weight:400;font-size:2.6rem;margin:10px 0 14px;">Your bag is empty</h1><p style="color:var(--grey);margin:0 0 28px;">Explore seasonal campaigns and permanent wardrobe anchors.</p><a href="#/shop" class="btn btn-dark">Explore Collection</a></section>`;
+      return;
+    }
+    app.innerHTML = `
+      <section class="sub-header"><div class="container"><div class="breadcrumb"><a href="#/">Home</a> / Shopping Bag</div><h1>Shopping Bag</h1></div></section>
+      <div class="container two-col">
+        <div>
+          ${state.cart.map((it, idx) => {
+            const p = byId(it.productId); if (!p) return '';
+            return `<div class="cart-row"><img src="${p.image}" alt="${p.name}" /><div style="display:flex;flex-direction:column;justify-content:space-between;"><div style="display:flex;justify-content:space-between;gap:12px;"><div><a href="#/product/${p.id}" class="serif" style="font-size:1.15rem;">${p.name}</a><div style="font-size:0.78rem;color:var(--grey);margin-top:4px;">${it.color} · Size ${it.size}</div></div><div>${inr(p.price*it.qty)}</div></div><div style="display:flex;justify-content:space-between;align-items:center;"><div class="qty-box" style="height:36px;"><button type="button" data-cd="${idx}">−</button><span>${it.qty}</span><button type="button" data-ci="${idx}">+</button></div><button type="button" data-cr="${idx}" class="link-line" style="font-size:0.62rem;color:var(--grey);">Remove</button></div></div></div>`;
+          }).join('')}
+        </div>
+        <aside class="summary-box">
+          <h3 class="serif" style="font-weight:400;font-size:1.5rem;margin:0 0 20px;">Order Summary</h3>
+          <div class="s-row"><span>Subtotal</span><span>${inr(t.subtotal)}</span></div>
+          ${t.discount ? `<div class="s-row" style="color:#3A5A40;"><span>Discount (${state.discountCode.toUpperCase()})</span><span>−${inr(t.discount)}</span></div>` : ''}
+          <div class="s-row"><span>Shipping</span><span>${t.shipping===0?'Complimentary':inr(t.shipping)}</span></div>
+          <div class="s-row" style="color:var(--grey);font-size:0.78rem;"><span>Incl. est. GST (12%)</span><span>${inr(t.gst)}</span></div>
+          <div class="s-row total"><span>Total</span><span>${inr(t.total)}</span></div>
+          <form id="prForm" style="display:flex;gap:8px;margin:18px 0;"><input type="text" id="prIn" value="${state.discountCode}" placeholder="Promo code (LARK10)" style="flex:1;border:1px solid var(--rule);padding:10px;background:var(--white);outline:none;" /><button type="submit" class="btn btn-outline btn-sm">Apply</button></form>
+          <a href="#/checkout" class="btn btn-dark btn-full">Proceed to Checkout</a>
+        </aside>
+      </div>
+    `;
+    app.querySelectorAll('[data-cd]').forEach(b => b.addEventListener('click', () => { const i = Number(b.dataset.cd); if (state.cart[i].qty > 1) state.cart[i].qty--; else state.cart.splice(i,1); save(); renderCart(); }));
+    app.querySelectorAll('[data-ci]').forEach(b => b.addEventListener('click', () => { state.cart[Number(b.dataset.ci)].qty++; save(); renderCart(); }));
+    app.querySelectorAll('[data-cr]').forEach(b => b.addEventListener('click', () => { state.cart.splice(Number(b.dataset.cr),1); save(); renderCart(); }));
+    document.getElementById('prForm').addEventListener('submit', e => {
+      e.preventDefault(); const c = document.getElementById('prIn').value.trim().toUpperCase();
+      if (c === 'LARK10' || c === '') { state.discountCode = c; save(); renderCart(); toast(c ? 'LARK10 applied (10% preview discount)' : 'Promo removed'); }
+      else toast('Try LARK10 for preview');
+    });
+  }
+
+  /* PAGE 10 — CHECKOUT */
+  function renderCheckout() {
+    if (!state.cart.length) { renderCart(); return; }
+    const t = totals(); let pay = 'UPI (GPay / PhonePe / Paytm)';
+    app.innerHTML = `
+      <section class="sub-header"><div class="container"><div class="breadcrumb"><a href="#/cart">Shopping Bag</a> / Checkout</div><h1>Checkout</h1></div></section>
+      <div class="container two-col">
+        <form id="coForm">
+          <div class="notice"><strong>Payment Integration Notice:</strong> Form validation runs locally. Connect Razorpay or Stripe serverless endpoints during deployment to charge real Indian payments (UPI, Cards, Net Banking, COD). No real payment is processed in preview.</div>
+          <h3 class="serif" style="font-weight:400;font-size:1.35rem;margin:28px 0 14px;">1. Contact</h3>
+          <div class="form-grid cols-2">
+            <div class="field"><label>Email</label><input type="email" id="ce" required value="${state.user?.email||''}" /></div>
+            <div class="field"><label>Mobile (+91)</label><input type="tel" id="cp" required /></div>
+          </div>
+          <h3 class="serif" style="font-weight:400;font-size:1.35rem;margin:32px 0 14px;">2. Shipping Address</h3>
+          <div class="form-grid cols-2">
+            <div class="field" style="grid-column:1/-1;"><label>Full Name</label><input type="text" id="cn" required value="${state.user?.name||''}" /></div>
+            <div class="field" style="grid-column:1/-1;"><label>Street Address</label><input type="text" id="ca" required /></div>
+            <div class="field"><label>City</label><input type="text" id="cc" required /></div>
+            <div class="field"><label>State</label><input type="text" id="cs" required /></div>
+            <div class="field"><label>PIN Code</label><input type="text" id="cpin" required pattern="\\d{6}" maxlength="6" /></div>
+            <div class="field"><label>Country</label><input type="text" value="India" required /></div>
+          </div>
+          <h3 class="serif" style="font-weight:400;font-size:1.35rem;margin:32px 0 14px;">3. Payment Method</h3>
+          ${['UPI (GPay / PhonePe / Paytm)', 'Credit / Debit Card', 'Net Banking', 'Cash on Delivery'].map((m,i)=>`<label class="pay-opt ${i===0?'active':''}"><input type="radio" name="pay" value="${m}" ${i===0?'checked':''}/> <span>${m}</span></label>`).join('')}
+          <button type="submit" class="btn btn-dark btn-full" style="margin-top:20px;">Validate Order Payload</button>
+        </form>
+        <aside class="summary-box">
+          <h3 class="serif" style="font-weight:400;font-size:1.5rem;margin:0 0 20px;">Summary</h3>
+          ${state.cart.map(i => `<div class="s-row"><span>${byId(i.productId).name} (${i.size}) × ${i.qty}</span><span>${inr(byId(i.productId).price*i.qty)}</span></div>`).join('')}
+          <div style="border-top:1px solid var(--rule);margin-top:14px;padding-top:14px;">
+            <div class="s-row"><span>Subtotal</span><span>${inr(t.subtotal)}</span></div>
+            ${t.discount?`<div class="s-row" style="color:#3A5A40;"><span>Discount</span><span>−${inr(t.discount)}</span></div>`:''}
+            <div class="s-row"><span>Shipping</span><span>${t.shipping===0?'Complimentary':inr(t.shipping)}</span></div>
+            <div class="s-row total"><span>Total Payable</span><span>${inr(t.total)}</span></div>
+          </div>
+        </aside>
+      </div>
+    `;
+    app.querySelectorAll('input[name="pay"]').forEach(r => r.addEventListener('change', () => {
+      app.querySelectorAll('.pay-opt').forEach(o => o.classList.remove('active'));
+      r.parentElement.classList.add('active'); pay = r.value;
+    }));
+    document.getElementById('coForm').addEventListener('submit', e => {
+      e.preventDefault();
+      openModal(`<span class="eyebrow">Integration Validation</span><h2 class="serif" style="font-weight:400;font-size:1.9rem;margin:8px 0 12px;">Order Payload Ready</h2><p style="font-size:0.9rem;color:#444;">Validation succeeded for <strong>${document.getElementById('cn').value}</strong> (${pay}). No payment has been charged because live merchant credentials are not configured in this preview.</p><div class="notice"><strong>Payable Total:</strong> ${inr(t.total)} · <strong>PIN:</strong> ${document.getElementById('cpin').value}</div><button class="btn btn-dark btn-sm" id="cx">Close</button>`);
+      document.getElementById('cx').addEventListener('click', closeModal);
+    });
+  }
+
+  /* PAGES 11, 12, 13 — SPLIT-SCREEN AUTH & MY ACCOUNT */
+  function renderAuth(mode) {
+    const img = mode === 'signup' ? IMG.womenPortrait : IMG.menPortrait;
+    if (mode === 'login') {
+      app.innerHTML = `
+        <div class="auth-split">
+          <div class="auth-photo"><img src="${img}" alt="LARK Client Access" loading="eager" decoding="async" onerror="this.onerror=null;this.src=IMG.noir;" /></div>
+          <div class="auth-panel"><div class="auth-inner">
+            <span class="eyebrow">Client Access</span>
+            <h1 class="serif" style="font-weight:400;font-size:2.4rem;margin:8px 0 10px;">Sign In</h1>
+            <p style="font-size:0.86rem;color:var(--grey);margin:0 0 28px;">Preview mode — connect Supabase Auth or Firebase Auth in production.</p>
+            <form id="liF" class="form-grid">
+              <div class="field"><label>Email or Mobile</label><input type="text" id="liE" required /></div>
+              <div class="field"><label>Password</label><div class="pw-wrap"><input type="password" id="liP" required /><button type="button" class="pw-toggle" id="liT">Show</button></div></div>
+              <div style="display:flex;justify-content:space-between;font-size:0.8rem;"><label><input type="checkbox" /> Remember me</label><a href="#/forgot-password" style="text-decoration:underline;">Forgot password?</a></div>
+              <button type="submit" class="btn btn-dark btn-full">Sign In</button>
+            </form>
+            <p style="font-size:0.85rem;color:var(--grey);margin-top:24px;">New client? <a href="#/signup" style="color:var(--black);text-decoration:underline;">Create an account</a></p>
+          </div></div>
+        </div>
+      `;
+      document.getElementById('liT').addEventListener('click', e => { const x = document.getElementById('liP'); x.type = x.type==='password'?'text':'password'; e.target.textContent = x.type==='password'?'Show':'Hide'; });
+      document.getElementById('liF').addEventListener('submit', e => { e.preventDefault(); state.user = { name: 'Client Preview', email: document.getElementById('liE').value.trim() }; save(); navigate('#/account'); });
+    } else if (mode === 'signup') {
+      app.innerHTML = `
+        <div class="auth-split">
+          <div class="auth-photo"><img src="${img}" alt="LARK Registration" loading="eager" decoding="async" onerror="this.onerror=null;this.src=IMG.womenWide;" /></div>
+          <div class="auth-panel"><div class="auth-inner">
+            <span class="eyebrow">Membership</span>
+            <h1 class="serif" style="font-weight:400;font-size:2.4rem;margin:8px 0 10px;">Create Account</h1>
+            <p style="font-size:0.86rem;color:var(--grey);margin:0 0 28px;">Preview mode — connect your production Auth provider before launch.</p>
+            <form id="suF" class="form-grid">
+              <div class="field"><label>Full Name</label><input type="text" id="suN" required /></div>
+              <div class="field"><label>Email</label><input type="email" id="suE" required /></div>
+              <div class="field"><label>Mobile</label><input type="tel" required /></div>
+              <div class="field"><label>Password</label><input type="password" required minlength="6" /></div>
+              <label style="font-size:0.8rem;color:#444;display:flex;gap:8px;"><input type="checkbox" required /> I accept the Terms and Privacy Policy.</label>
+              <button type="submit" class="btn btn-dark btn-full">Create Account</button>
+            </form>
+            <p style="font-size:0.85rem;color:var(--grey);margin-top:24px;">Already registered? <a href="#/login" style="color:var(--black);text-decoration:underline;">Sign in</a></p>
+          </div></div>
+        </div>
+      `;
+      document.getElementById('suF').addEventListener('submit', e => { e.preventDefault(); state.user = { name: document.getElementById('suN').value.trim(), email: document.getElementById('suE').value.trim() }; save(); navigate('#/account'); });
+    } else {
+      app.innerHTML = `
+        <div class="auth-split">
+          <div class="auth-photo"><img src="${IMG.menPortrait}" alt="LARK Password Recovery" loading="eager" decoding="async" onerror="this.onerror=null;this.src=IMG.noir;" /></div>
+          <div class="auth-panel"><div class="auth-inner">
+            <span class="eyebrow">Recovery</span>
+            <h1 class="serif" style="font-weight:400;font-size:2.2rem;margin:8px 0 14px;">Forgot Password</h1>
+            <form id="fpF" class="form-grid"><div class="field"><label>Registered Email</label><input type="email" required /></div><button class="btn btn-dark btn-full" type="submit">Send Reset Link</button></form>
+            <div id="fpM" class="notice" style="display:none;"></div>
+            <p style="margin-top:20px;"><a href="#/login" class="link-line">Back to Sign In</a></p>
+          </div></div>
+        </div>
+      `;
+      document.getElementById('fpF').addEventListener('submit', e => { e.preventDefault(); const m = document.getElementById('fpM'); m.style.display='block'; m.textContent='Captured in preview. Connect Auth provider to dispatch live recovery emails.'; });
+    }
+  }
+
+  function renderAccount() {
+    if (!state.user) { renderAuth('login'); return; }
+    let tab = 'profile';
+    function draw() {
+      let body = tab === 'profile'
+        ? `<h2 class="serif" style="font-weight:400;font-size:1.8rem;margin:0 0 16px;">Personal Profile</h2><div class="notice">Local preview session. Connect Supabase Auth or Firebase Auth for real multi-device accounts.</div><p><strong>Name:</strong> ${state.user.name}<br/><strong>Email:</strong> ${state.user.email}</p>`
+        : tab === 'addresses'
+        ? `<h2 class="serif" style="font-weight:400;font-size:1.8rem;margin:0 0 16px;">Saved Addresses</h2>${state.addresses.map(a=>`<div class="notice">${a}</div>`).join('')||'<p style="color:var(--grey);">No addresses saved yet.</p>'}`
+        : `<h2 class="serif" style="font-weight:400;font-size:1.8rem;margin:0 0 16px;">Order History</h2><p style="color:var(--grey);">No verified orders recorded yet.</p><a href="#/order-tracking" class="link-line">Order Tracking</a>`;
+      app.innerHTML = `<section class="sub-header"><div class="container"><span class="eyebrow">My Account</span><h1>${state.user.name}</h1></div></section><div class="container account-layout"><nav class="account-nav"><button class="${tab==='profile'?'active':''}" data-t="profile">Profile</button><button class="${tab==='addresses'?'active':''}" data-t="addresses">Addresses</button><button class="${tab==='orders'?'active':''}" data-t="orders">Orders</button><button data-nav="#/wishlist">Wishlist (${state.wishlist.length})</button><button id="loBtn" style="color:var(--danger);">Sign Out</button></nav><div>${body}</div></div>`;
+      app.querySelectorAll('[data-t]').forEach(b => b.addEventListener('click', () => { tab = b.dataset.t; draw(); }));
+      document.getElementById('loBtn').addEventListener('click', () => { state.user = null; save(); navigate('#/'); });
+    }
+    draw();
+  }
+
+  /* PAGE 14 — WISHLIST */
+  function renderWishlist() {
+    const items = state.wishlist.map(byId).filter(Boolean);
+    app.innerHTML = `<section class="sub-header"><div class="container"><div class="breadcrumb"><a href="#/">Home</a> / Wishlist</div><h1>Wishlist</h1><p>Saved pieces awaiting your selection.</p></div></section><section class="section"><div class="container">${items.length ? `<div class="prod-grid cols-4">${items.map(pCard).join('')}</div>` : `<div style="text-align:center;padding:64px 0;"><p class="serif" style="font-size:1.5rem;">Your wishlist is empty.</p><a href="#/shop" class="btn btn-dark btn-sm">Shop Collection</a></div>`}</div></section>`;
+  }
+
+  /* PAGE 15 — OUR STORY */
+  function renderOurStory() {
+    app.innerHTML = `
+      <section class="cinema-hero" style="min-height:72vh;">
+        <img class="cinema-img" src="${IMG.boutique}" alt="LARK Flagship Architecture" />
+        <div class="cinema-scrim"></div>
+        <div class="container cinema-content">
+          <span class="eyebrow light">The Maison</span>
+          <h1 class="cinema-display">Our Story</h1>
+          <p class="cinema-sub">Founded on a simple conviction: true luxury never asks for attention. It earns permanence.</p>
+        </div>
+      </section>
+      <section class="manifesto"><div class="container"><span class="eyebrow">Since Inception</span><blockquote>“Clothing should not mask who stands inside it. It should clarify silhouette, stillness, and personal presence.”</blockquote></div></section>
+      <section class="section section-ivory">
+        <div class="container story-split">
+          <img src="${IMG.craft}" alt="Tailoring Atelier Table" />
+          <div>
+            <span class="eyebrow">Design Ethos</span>
+            <h2>A Disciplined Palette</h2>
+            <p>Every season is anchored in deep black, alabaster white, warm ivory, stone, beige, and charcoal. That restraint allows pieces across collections to layer harmoniously year after year.</p>
+            <a href="#/craftsmanship" class="btn btn-dark">Explore Craftsmanship</a>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  /* PAGE 16 — CRAFTSMANSHIP */
+  function renderCraftsmanship() {
+    app.innerHTML = `
+      <section class="cinema-hero" style="min-height:70vh;">
+        <img class="cinema-img" src="${IMG.craft}" alt="LARK Atelier Fabrics" />
+        <div class="cinema-scrim"></div>
+        <div class="container cinema-content">
+          <span class="eyebrow light">Atelier Standards</span>
+          <h1 class="cinema-display">Craftsmanship</h1>
+          <p class="cinema-sub">Tactile honesty, balanced seam architecture, and considered garment care.</p>
+        </div>
+      </section>
+      <div class="container prose">
+        <h2>Material Honesty</h2>
+        <p>We select woven linens, structured twills, fine-gauge knits, and heavyweight jerseys for hand-feel and longevity. Verified fiber certifications, exact GSM specs, and manufacturing disclosures will be published upon supplier finalisation.</p>
+        <h2>Construction Details</h2>
+        <p>Bound collars, clean French-inspired internal finishing, tonal matte buttons, and reinforced welt pockets preserve structural poise across repeated wear.</p>
+      </div>
+    `;
+  }
+
+  /* PAGE 17 — THE ATELIER ARCHIVE */
+  function renderArchive() {
+    app.innerHTML = `
+      <section class="sub-header">
+        <div class="container">
+          <div class="breadcrumb"><a href="#/">Home</a> / The Atelier Archive</div>
+          <span class="eyebrow">Visual Essays</span>
+          <h1>The Atelier Archive</h1>
+          <p>Seasonal films, architectural studies, and campaign photographs preserved from the LARK house.</p>
+        </div>
+      </section>
+      <div>
+        ${ARCHIVE_CAMPAIGNS.map(c => `
+          <section class="cinema-band" style="min-height:72vh;">
+            <img class="cinema-img" src="${c.image}" alt="${c.title}" loading="lazy" />
+            <div class="cinema-scrim ${c.num==='01'?'noir':''}"></div>
+            <div class="container cinema-content">
+              <span class="eyebrow light">Study ${c.num} · ${c.season}</span>
+              <h2 class="cinema-display" style="font-size:clamp(2rem,4.5vw,3.8rem);">${c.title}</h2>
+              <p class="cinema-sub">${c.desc}</p>
+              <a href="${c.link}" class="btn btn-ghost-light">Explore Collection</a>
+            </div>
+          </section>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  /* PAGE 18 — SIZE GUIDE */
+  function renderSizeGuide() {
+    app.innerHTML = `
+      <section class="sub-header"><div class="container"><div class="breadcrumb"><a href="#/">Home</a> / Size Guide</div><span class="eyebrow">Fit Reference</span><h1>Size Guide</h1><p>Toggle between centimetres and inches.</p></div></section>
+      <div class="container prose" style="max-width:900px;">
+        <div class="chip-row" style="margin-bottom:24px;">
+          <button class="f-chip ${state.sizeUnit==='cm'?'active':''}" id="uCm">Centimetres (cm)</button>
+          <button class="f-chip ${state.sizeUnit==='in'?'active':''}" id="uIn">Inches (in)</button>
+        </div>
+        <div style="overflow-x:auto;">
+          <table class="clean-table">
+            <thead><tr><th>Size</th><th>Chest</th><th>Waist</th><th>Hip</th><th>Shoulder</th></tr></thead>
+            <tbody>
+              ${[['XS',[84,88],[66,70],[90,94],40],['S',[89,94],[71,76],[95,100],42],['M',[95,100],[77,82],[101,106],44],['L',[101,106],[83,88],[107,112],46],['XL',[107,112],[89,94],[113,118],48],['XXL',[113,118],[95,100],[119,124],50]]
+                .map(([sz,c,w,h,sh]) => {
+                  const fmt = v => state.sizeUnit==='cm' ? `${v[0]}–${v[1]} cm` : `${(v[0]/2.54).toFixed(1)}–${(v[1]/2.54).toFixed(1)} in`;
+                  return `<tr><td><strong>${sz}</strong></td><td>${fmt(c)}</td><td>${fmt(w)}</td><td>${fmt(h)}</td><td>${state.sizeUnit==='cm'?sh+' cm':(sh/2.54).toFixed(1)+' in'}</td></tr>`;
+                }).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `;
+    document.getElementById('uCm').addEventListener('click', () => { state.sizeUnit='cm'; renderSizeGuide(); });
+    document.getElementById('uIn').addEventListener('click', () => { state.sizeUnit='in'; renderSizeGuide(); });
+  }
+
+  /* PAGE 19 — ORDER TRACKING */
+  function renderOrderTracking() {
+    app.innerHTML = `
+      <section class="sub-header"><div class="container"><div class="breadcrumb"><a href="#/">Home</a> / Order Tracking</div><span class="eyebrow">Dispatch</span><h1>Order Tracking</h1><p>Lookup shipment progress with your order reference.</p></div></section>
+      <div class="container prose" style="max-width:620px;">
+        <form id="trF" style="display:flex;flex-wrap:wrap;gap:10px;"><input type="text" id="trI" required placeholder="e.g., LARK-1001" style="flex:1;min-width:200px;border:1px solid var(--rule);padding:12px;" /><button class="btn btn-dark" type="submit">Track</button></form>
+        <div id="trOut" style="margin-top:28px;"></div>
+      </div>
+    `;
+    document.getElementById('trF').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('trOut').innerHTML = `<div class="notice">Connect a live courier API (Shiprocket / Delhivery) to pull real-time AWB tracking events.</div><div class="timeline"><div class="tl-step"><div class="tl-dot done"></div><div><strong>Order Confirmed</strong></div></div><div class="tl-step"><div class="tl-dot"></div><div><strong>Prepared at Atelier</strong></div></div><div class="tl-step"><div class="tl-dot"></div><div><strong>Dispatched</strong></div></div><div class="tl-step"><div class="tl-dot"></div><div><strong>Delivered</strong></div></div></div>`;
+    });
+  }
+
+  /* PAGE 20 — CLIENT CARE HUB */
+  function renderClientCare(initialTab = 'shipping') {
+    let tab = initialTab;
+    function draw() {
+      let body = '';
+      if (tab === 'shipping') body = `<h2>Shipping Policy</h2><p>Complimentary standard shipping on orders of ₹4,999 and above; ₹249 below threshold. Dispatch within 24–48 business hours. [Insert final courier SLA.]</p>`;
+      if (tab === 'returns') body = `<h2>Returns &amp; Exchanges</h2><p>Unworn garments with original tags may be requested for return or exchange within [7 / 14 days — placeholder] of delivery.</p>`;
+      if (tab === 'refunds') body = `<h2>Refund Policy</h2><p>Approved refunds are returned to the original payment method within [5–7 business days — placeholder] after inspection.</p>`;
+      if (tab === 'faq') body = `<div class="accordion">${FAQS.map((f,i)=>`<div class="acc-item ${i===0?'open':''}"><button class="acc-trigger" type="button">${f.q}<span>${i===0?'−':'+'}</span></button><div class="acc-panel">${f.a}</div></div>`).join('')}</div>`;
+      app.innerHTML = `<section class="sub-header"><div class="container"><div class="breadcrumb"><a href="#/">Home</a> / Client Care</div><span class="eyebrow">Services &amp; Policies</span><h1>Client Care</h1></div></section><div class="container prose" style="max-width:860px;"><div class="chip-row" style="margin-bottom:28px;">${[['shipping','Shipping'],['returns','Returns'],['refunds','Refunds'],['faq','FAQ']].map(([k,l])=>`<button class="f-chip ${tab===k?'active':''}" data-ct="${k}">${l}</button>`).join('')}</div>${body}</div>`;
+      app.querySelectorAll('[data-ct]').forEach(b => b.addEventListener('click', () => { tab = b.dataset.ct; draw(); }));
+      app.querySelectorAll('.acc-trigger').forEach(btn => btn.addEventListener('click', () => { const op = btn.parentElement.classList.toggle('open'); btn.querySelector('span').textContent = op ? '−' : '+'; }));
+    }
+    draw();
+  }
+
+  /* PAGE 21 — CONTACT */
+  function renderContact() {
+    app.innerHTML = `
+      <section class="sub-header"><div class="container"><div class="breadcrumb"><a href="#/">Home</a> / Contact</div><span class="eyebrow">Concierge</span><h1>Contact Us</h1><p>Private styling advice, order assistance, and press inquiries.</p></div></section>
+      <section class="section">
+        <div class="container story-split" style="align-items:start;">
+          <form id="ctF" class="form-grid">
+            <div class="field"><label>Full Name</label><input type="text" required /></div>
+            <div class="field"><label>Email</label><input type="email" required /></div>
+            <div class="field"><label>Subject</label><select><option>Order Assistance</option><option>Sizing &amp; Fit</option><option>Returns &amp; Exchanges</option><option>Press / Partnerships</option></select></div>
+            <div class="field"><label>Message</label><textarea rows="5" required></textarea></div>
+            <button type="submit" class="btn btn-dark">Send Inquiry</button>
+            <div id="ctM" class="notice" style="display:none;"></div>
+          </form>
+          <div>
+            <img src="${IMG.boutique}" alt="LARK Flagship" style="margin-bottom:24px;" />
+            <p style="font-size:0.9rem;"><strong>Concierge:</strong> support@lark.co<br/><strong>Hours:</strong> Mon–Sat, 10:00 AM – 6:30 PM IST<br/><strong>Address:</strong> [Insert registered studio address]</p>
+          </div>
+        </div>
+      </section>
+    `;
+    document.getElementById('ctF').addEventListener('submit', e => { e.preventDefault(); const m = document.getElementById('ctM'); m.style.display='block'; m.textContent='Inquiry validated in preview. Connect Resend or Formspree for live delivery.'; e.target.reset(); });
+  }
+
+  function renderLegal(title, body) {
+    app.innerHTML = `<section class="sub-header"><div class="container"><div class="breadcrumb"><a href="#/">Home</a> / ${title}</div><span class="eyebrow">Legal</span><h1>${title}</h1></div></section><div class="container prose">${body}</div>`;
+  }
+
+  function render404() {
+    app.innerHTML = `<section style="text-align:center;padding:140px 24px;"><span class="eyebrow">404</span><h1 class="serif" style="font-weight:400;font-size:clamp(2.4rem,5vw,4rem);margin:10px 0 16px;">Page Not Found</h1><a href="#/" class="btn btn-dark">Return to Flagship</a></section>`;
+  }
+
+  /* =================================================================
+     6. ROUTER & FLOATING HEADER CONTROLLER
+     ================================================================= */
+  const heroRoutes = new Set(['/', '/men', '/women', '/new-arrivals', '/our-story', '/craftsmanship']);
+  const header = document.getElementById('siteHeader');
+
+  function updateHeaderStyle(path) {
+    const isHero = heroRoutes.has(path) || path.startsWith('/collection/');
+    header.classList.toggle('over-hero', isHero);
+    header.classList.toggle('scrolled', window.scrollY > 56);
+  }
+  let currentRoute = '#/';
+  function getInitialRoute() {
+    try { return (location.hash && location.hash.startsWith('#/')) ? location.hash : '#/'; }
+    catch (e) { return '#/'; }
+  }
+  function navigate(target) {
+    const normalized = (!target || target === '#') ? '#/' : (target.startsWith('#') ? target : '#' + target);
+    currentRoute = normalized;
+    closeDr();
+    if (typeof so !== 'undefined' && so) so.classList.remove('open');
+    try { if (history && history.replaceState) history.replaceState(null, '', normalized); } catch (e) {}
+    router(normalized);
+  }
+  window.addEventListener('scroll', () => {
+    const raw = (currentRoute || '#/').replace(/^#/, '').split('?')[0] || '/';
+    updateHeaderStyle(raw);
+  });
+
+  function router(routeOverride) {
+    const raw = ((typeof routeOverride === 'string' ? routeOverride : currentRoute) || '#/').replace(/^#/, '');
+    const [pathPart, qPart] = raw.split('?');
+    const path = pathPart || '/';
+    const qp = new URLSearchParams(qPart || '');
+    currentRoute = '#' + path + (qPart ? '?' + qPart : '');
+
+    try { window.scrollTo(0, 0); } catch (e) {}
+    try { document.documentElement.scrollTop = 0; document.body.scrollTop = 0; } catch (e) {}
+    updateHeaderStyle(path);
+
+    document.querySelectorAll('.nav-link').forEach(a => a.classList.remove('active'));
+    const seg = path.split('/')[1];
+    const act = document.querySelector(`.nav-link[data-route="${seg}"]`);
+    if (act) act.classList.add('active');
+
+    if (path === '/') renderHome();
+    else if (path === '/men') renderMen(qp);
+    else if (path === '/women') renderWomen(qp);
+    else if (path === '/new-arrivals') renderNewArrivals();
+    else if (path === '/collections') renderCollections();
+    else if (path.startsWith('/collection/')) renderCollectionDetail(path.replace('/collection/', ''));
+    else if (path === '/best-sellers') renderBestSellers();
+    else if (path === '/shop' || path === '/search') renderShop(qp);
+    else if (path.startsWith('/product/')) renderPDP(path.replace('/product/', ''));
+    else if (path === '/cart') renderCart();
+    else if (path === '/checkout') renderCheckout();
+    else if (path === '/login') renderAuth('login');
+    else if (path === '/signup') renderAuth('signup');
+    else if (path === '/forgot-password') renderAuth('forgot');
+    else if (path === '/account') renderAccount();
+    else if (path === '/wishlist') renderWishlist();
+    else if (path === '/our-story' || path === '/about') renderOurStory();
+    else if (path === '/craftsmanship') renderCraftsmanship();
+    else if (path === '/archive') renderArchive();
+    else if (path === '/size-guide') renderSizeGuide();
+    else if (path === '/order-tracking') renderOrderTracking();
+    else if (path === '/client-care' || path === '/faq') renderClientCare(path === '/faq' ? 'faq' : 'shipping');
+    else if (path === '/shipping-policy') renderClientCare('shipping');
+    else if (path === '/returns-policy') renderClientCare('returns');
+    else if (path === '/refund-policy') renderClientCare('refunds');
+    else if (path === '/contact') renderContact();
+    else if (path === '/privacy-policy') renderLegal('Privacy Policy', '<p>Outlines how LARK CLOTHING .CO collects and safeguards personal data. <strong>[Placeholder]:</strong> Insert registered entity, GSTIN, and Grievance Officer contact before launch.</p>');
+    else if (path === '/terms') renderLegal('Terms & Conditions', '<p>Governs orders, pricing, intellectual property, and jurisdiction (India). <strong>[Placeholder]:</strong> Insert legal entity details prior to launch.</p>');
+    else render404();
+  }
+
+  /* Global Delegation */
+  document.addEventListener('click', e => {
+    const w = e.target.closest('[data-wish]');
+    if (w) { e.stopPropagation(); toggleWish(w.dataset.wish); w.classList.toggle('active'); if (currentRoute.startsWith('#/wishlist')) renderWishlist(); return; }
+    const qv = e.target.closest('[data-qv]');
+    if (qv) { e.stopPropagation(); showQuickView(qv.dataset.qv); return; }
+    const qa = e.target.closest('[data-qa]');
+    if (qa) { e.stopPropagation(); addToCart(qa.dataset.qa); return; }
+    const n = e.target.closest('[data-nav]');
+    if (n) { e.preventDefault(); navigate(n.dataset.nav); return; }
+    const a = e.target.closest('a[href^="#/"]');
+    if (a) { e.preventDefault(); navigate(a.getAttribute('href')); return; }
+  });
+
+  // Mobile Drawer
+  const dr = document.getElementById('mobileDrawer'), bd = document.getElementById('drawerBackdrop');
+  const closeDr = () => { dr.classList.remove('open'); bd.classList.remove('open'); };
+  document.getElementById('openMenuBtn').addEventListener('click', () => { dr.classList.add('open'); bd.classList.add('open'); });
+  document.getElementById('closeMenuBtn').addEventListener('click', closeDr);
+  bd.addEventListener('click', closeDr);
+  document.querySelectorAll('.dc').forEach(a => a.addEventListener('click', closeDr));
+  document.querySelectorAll('[data-acc]').forEach(b => b.addEventListener('click', () => {
+    const s = document.getElementById(b.dataset.acc);
+    const op = s.classList.toggle('open');
+    b.querySelector('span').textContent = op ? '−' : '+';
+  }));
+
+  // Search
+  const so = document.getElementById('searchOverlay'), si = document.getElementById('globalSearchInput');
+  document.getElementById('openSearchBtn').addEventListener('click', () => { so.classList.add('open'); setTimeout(() => si.focus(), 160); });
+  document.getElementById('closeSearchBtn').addEventListener('click', () => so.classList.remove('open'));
+  const doSearch = q => { so.classList.remove('open'); navigate('#/shop?q=' + encodeURIComponent(q)); };
+  document.getElementById('runSearchBtn').addEventListener('click', () => doSearch(si.value.trim()));
+  si.addEventListener('keydown', e => { if (e.key === 'Enter') doSearch(si.value.trim()); });
+  document.querySelectorAll('.s-chip').forEach(c => c.addEventListener('click', () => doSearch(c.dataset.q)));
+
+  // Modal & Footer
+  document.getElementById('modalCloseBtn').addEventListener('click', closeModal);
+  document.getElementById('modalBackdrop').addEventListener('click', e => { if (e.target.id === 'modalBackdrop') closeModal(); });
+  document.getElementById('footerNlForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const em = document.getElementById('footerNlEmail').value.trim();
+    state.newsletter.push(em); save();
+    document.getElementById('footerNlMsg').textContent = 'Preview recorded: ' + em;
+    e.target.reset();
+  });
+
+  document.getElementById('yearSpan').textContent = new Date().getFullYear();
+  syncBadges();
+  window.addEventListener('hashchange', () => { try { if (location.hash && location.hash !== currentRoute) router(location.hash); } catch (e) {} });
+  router(getInitialRoute());
+})();
+</script>
+</body>
+</html>
