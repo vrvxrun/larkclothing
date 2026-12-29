@@ -1,22 +1,27 @@
 # Lark Clothing
 
-**Lark Clothing** is a modern, minimalist clothing storefront website deployed on **Cloudflare Pages** and managed through GitHub.
+**Live Site:** [larkclothing.pages.dev](https://larkclothing.pages.dev)  
+**Repository:** [github.com/vrvxrun/larkclothing](https://github.com/vrvxrun/larkclothing)
+
+**Lark Clothing** is a modern, minimalist clothing brand storefront website built with clean web technologies, managed through GitHub, and automatically deployed on **Cloudflare Pages**.
 
 ---
 
 ## Features
 
-- **Clean & Responsive Layout:** Designed to look sharp and navigate smoothly across both desktop and mobile screens.
-- **Fast Static Delivery:** Served globally through Cloudflare Pages for quick load times.
-- **Continuous Deployment:** Every update committed to the `main` branch automatically triggers a fresh deployment on Cloudflare Pages.
+- **Minimalist Storefront UI:** Clean, distraction-free layout tailored to highlight apparel and brand aesthetics.
+- **Responsive Design:** Adapts smoothly across desktop, tablet, and mobile screens.
+- **Fast Global Delivery:** Hosted on Cloudflare Pages' global edge network for quick page loads.
+- **Automated CI/CD:** Every commit pushed or uploaded to the `main` branch automatically triggers a fresh production deployment.
+- **Zero-Config Static Architecture:** Lightweight HTML, CSS, and JavaScript with no heavy build step required.
 
 ---
 
 ## Tech Stack
 
-- **Frontend:** HTML, CSS, JavaScript
-- **Hosting & CI/CD:** Cloudflare Pages (connected to `main`)
-- **Version Control:** GitHub
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Hosting & CI/CD:** [Cloudflare Pages](https://pages.cloudflare.com/)
+- **Version Control:** GitHub (`main` branch)
 
 ---
 
